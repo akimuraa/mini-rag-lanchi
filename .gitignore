@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Proyecto Mini-RAG ---
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Embeddings e indices pesados: se regeneran con el código
+*.npy
+*.pkl
+*.faiss
+
+# Cache de modelos, por si se descarga dentro del repositorio
+.cache/
+
+# Variables de entorno (no las usamos, pero por seguridad)
+.env
+
+# Descomenta la siguiente linea si los PDF originales pesan mucho (decídelo con Catalina)
+# data/raw/
