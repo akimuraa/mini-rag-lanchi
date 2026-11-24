@@ -47,10 +47,10 @@ Acuerdo entre anotadoras: __ % (kappa = __).
 | # | Cambio | Por qué | Métrica | Antes → después |
 |---|---|---|---|---|
 | R0 | Reproducir la v0 como config `v0` de evaluar.py | Medir todas las variantes con el mismo evaluador; `validar_v0.py` comprueba que da lo mismo que la v0 cruda | Hit@3 / MRR (test) | v0 cruda 0,667 / 0,625 · config v0 0,667 / 0,625 |
-| R1 | Embedding inglés (`all-MiniLM-L6-v2`) → TF-IDF | Simplificación pedida en el enunciado | Hit@k, MRR | __ |
-| R2 | → embedding multilingüe | Corpus en español | Hit@k, MRR | __ |
-| R3 | Chunks de 500 caracteres → oraciones + título | No cortar oraciones; el fragmento conserva de qué documento habla | Hit@k, MRR | __ |
-| R4 | BM25 e híbrido (RRF) | Términos exactos (Fonasa, PAD, SAPU) + paráfrasis | Hit@k, MRR | __ |
+| R1 | Embedding inglés (`all-MiniLM-L6-v2`) → TF-IDF | Simplificación pedida en el enunciado | Hit@1 / Hit@3 / MRR | 0,30 / 0,45 / 0,408 → 0,70 / 0,90 / 0,801 |
+| R2 | → embedding multilingüe | Corpus en español | Hit@1 / Hit@3 / MRR | 0,30 / 0,45 / 0,408 → 0,60 / 0,85 / 0,728 |
+| R3 | Chunks de 500 caracteres → oraciones + título | No cortar oraciones; el fragmento conserva de qué documento habla | Hit@3 / MRR | TF-IDF: 0,90 / 0,801 → 0,95 / 0,750 · denso: 0,85 / 0,728 → 0,80 / 0,680 |
+| R4 | BM25 e híbrido (RRF) | Términos exactos (Fonasa, PAD, SAPU) + paráfrasis | Hit@3 / MRR | TF-IDF 0,95 / 0,750 → BM25 0,95 / 0,858 · híbrido 0,85 / 0,833 |
 | R5 | Configuración final: BM25 con k=4 (`v2_bm25`) en vez de híbrido | Elegida solo con dev: MRR 0,833 vs. 0,653 y Hit@3 1,00 vs. 0,67; además indexa en 0,1 s vs. ~21 s | MRR (test) | híbrido 0,833 → BM25 0,858 |
 
 ## Datos y evaluación (Catalina)

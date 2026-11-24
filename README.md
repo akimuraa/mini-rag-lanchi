@@ -38,3 +38,19 @@ Recuperación, sin LLM. Cada configuración cambia una sola cosa respecto de la 
 ```
 python evaluar.py --sin-llm --split dev --salida results/recuperacion_dev
 ```
+
+```
+python evaluar.py --sin-llm --split test --salida results/recuperacion
+```
+
+Resultados en test (20 preguntas con documento esperado):
+
+| Configuración | Fragmentos | Recuperador | Hit@1 | Hit@3 | Hit@5 | MRR |
+|---|---|---|---|---|---|---|
+| v0 (IA) | 500 caracteres | MiniLM inglés | 0,30 | 0,45 | 0,50 | 0,408 |
+| v0_tfidf | 500 caracteres | TF-IDF | 0,70 | 0,90 | 0,95 | 0,801 |
+| dense_multi | 500 caracteres | MiniLM multilingüe | 0,60 | 0,85 | 0,90 | 0,728 |
+| oraciones_tfidf | oraciones + título | TF-IDF | 0,60 | 0,95 | 0,95 | 0,750 |
+| oraciones_dense | oraciones + título | MiniLM multilingüe | 0,55 | 0,80 | 0,90 | 0,680 |
+| oraciones_hybrid | oraciones + título | BM25 + denso (RRF) | 0,80 | 0,85 | 0,85 | 0,833 |
+| **oraciones_bm25 / v2_bm25** | oraciones + título | **BM25** | **0,80** | **0,95** | **0,95** | **0,858** |
