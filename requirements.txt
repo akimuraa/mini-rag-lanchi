@@ -4,3 +4,6 @@ scikit-learn
 rank-bm25
 sentence-transformers
 ollama
+requests
+beautifulsoup4
+pypdf
