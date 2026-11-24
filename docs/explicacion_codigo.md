@@ -6,6 +6,7 @@ data/preguntas.csv        preguntas de dev y test con documento y respuesta espe
 data/corpus/doc_XX.txt    texto de cada documento (lo genera descargar_corpus.py)
 descargar_corpus.py       arma data/corpus desde los originales o desde url_descarga
 v0_crudo/rag_crudo.py     versión de la IA, sin modificar (etiqueta v0-ia-cruda)
+validar_v0.py             compara la v0 cruda con su réplica (config v0) de evaluar.py
 src/chunking.py           carga del corpus y fragmentación
 src/retrievers.py         TF-IDF, BM25, denso e híbrido
 src/generator.py          prompts y cliente de Ollama

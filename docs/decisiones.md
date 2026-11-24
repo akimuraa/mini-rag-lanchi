@@ -46,6 +46,7 @@ Acuerdo entre anotadoras: __ % (kappa = __).
 
 | # | Cambio | Por qué | Métrica | Antes → después |
 |---|---|---|---|---|
+| R0 | Reproducir la v0 como config `v0` de evaluar.py | Medir todas las variantes con el mismo evaluador; `validar_v0.py` comprueba que da lo mismo que la v0 cruda | Hit@3 / MRR (test) | v0 cruda 0,667 / 0,625 · config v0 0,667 / 0,625 |
 | R1 | Embedding inglés (`all-MiniLM-L6-v2`) → TF-IDF | Simplificación pedida en el enunciado | Hit@k, MRR | __ |
 | R2 | → embedding multilingüe | Corpus en español | Hit@k, MRR | __ |
 | R3 | Chunks de 500 caracteres → oraciones + título | No cortar oraciones; el fragmento conserva de qué documento habla | Hit@k, MRR | __ |
