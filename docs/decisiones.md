@@ -51,6 +51,7 @@ Acuerdo entre anotadoras: __ % (kappa = __).
 | R2 | → embedding multilingüe | Corpus en español | Hit@k, MRR | __ |
 | R3 | Chunks de 500 caracteres → oraciones + título | No cortar oraciones; el fragmento conserva de qué documento habla | Hit@k, MRR | __ |
 | R4 | BM25 e híbrido (RRF) | Términos exactos (Fonasa, PAD, SAPU) + paráfrasis | Hit@k, MRR | __ |
+| R5 | Configuración final: BM25 con k=4 (`v2_bm25`) en vez de híbrido | Elegida solo con dev: MRR 0,833 vs. 0,653 y Hit@3 1,00 vs. 0,67; además indexa en 0,1 s vs. ~21 s | MRR (test) | híbrido 0,833 → BM25 0,858 |
 
 ## Datos y evaluación (Catalina)
 

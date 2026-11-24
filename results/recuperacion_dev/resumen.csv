@@ -1,0 +1,12 @@
+config,modo,modelo,recuperador,chunking,k,prompt,n_preguntas,n_fragmentos,hit@1,hit@3,hit@5,hit@k,MRR,seg_indice
+v0,-,-,dense,caracteres,3,basico,7,840,0.5,0.667,0.833,0.667,0.625,21.1
+v0_tfidf,-,-,tfidf,caracteres,3,basico,7,840,0.5,0.833,1.0,0.833,0.672,0.2
+dense_multi,-,-,dense,caracteres,3,basico,7,840,0.333,0.5,0.833,0.5,0.483,19.3
+oraciones_tfidf,-,-,tfidf,oraciones,3,basico,7,900,0.667,0.833,0.833,0.833,0.75,0.2
+oraciones_bm25,-,-,bm25,oraciones,3,basico,7,900,0.667,1.0,1.0,1.0,0.833,0.1
+oraciones_dense,-,-,dense,oraciones,3,basico,7,900,0.5,0.667,0.833,0.667,0.597,21.9
+oraciones_hybrid,-,-,hybrid,oraciones,3,basico,7,900,0.5,0.667,0.833,0.667,0.653,23.0
+v1,-,-,hybrid,oraciones,4,estricto,7,900,0.5,0.667,0.833,0.833,0.653,22.0
+v1_bm25,-,-,bm25,oraciones,4,estricto,7,900,0.667,1.0,1.0,1.0,0.833,0.1
+v2,-,-,hybrid,oraciones,4,equilibrado,7,900,0.5,0.667,0.833,0.833,0.653,21.2
+v2_bm25,-,-,bm25,oraciones,4,equilibrado,7,900,0.667,1.0,1.0,1.0,0.833,0.4

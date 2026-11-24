@@ -21,3 +21,20 @@ python descargar_corpus.py
 ```
 
 Si el script no logra descargar algún documento, hay que guardarlo a mano como `data/corpus/doc_XX.txt` y volver a correrlo.
+
+## Versión de la IA (v0)
+
+`v0_crudo/rag_crudo.py` es el código tal como lo generó la IA (etiqueta `v0-ia-cruda`). El prompt que se usó está en `prompts/prompt_v0.md`.
+
+```
+python v0_crudo/rag_crudo.py      # chat; escribir "salir" para terminar
+python validar_v0.py test         # comprueba que la config v0 de evaluar.py da lo mismo que la v0 cruda
+```
+
+## Reproducir los resultados
+
+Recuperación, sin LLM. Cada configuración cambia una sola cosa respecto de la anterior:
+
+```
+python evaluar.py --sin-llm --split dev --salida results/recuperacion_dev
+```
