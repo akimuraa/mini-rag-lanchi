@@ -1,46 +1,90 @@
 # Registro de decisiones
 
 Cada fila es un cambio respecto de la versión de la IA (v0): qué cambió, por qué y con qué
-métrica se midió. Las cifras se llenan con `results/resumen_total.csv` (notebook, paso 9) y
-`results/tabla_respuestas.csv` (paso 10). Las decisiones de prompt se tomaron **solo con
-dev**; la tabla final es sobre **test** (20 preguntas con respuesta + 3 sin respuesta).
+métrica se midió. Las decisiones de prompt y de configuración se tomaron **solo con dev**
+(7 preguntas); los resultados finales son sobre **test** (20 preguntas con respuesta + 3 sin
+respuesta). Corpus: 40 documentos (ver D4).
 
-> Los espacios `__` se completan con los resultados de la corrida final.
+> Las métricas de respuesta de la sección de generación son las **automáticas** de
+> `evaluar.py` (cobertura de palabras clave de la respuesta esperada). Son aproximadas y
+> favorecen las respuestas largas. La tabla oficial sale de la anotación manual
+> (`results/*/anotacion_*.csv` → `python resumir_anotaciones.py`).
 
 ## Generación y prompts (Yuli)
 
 | # | Cambio | Por qué (fundamento) | Métrica | Antes → después |
 |---|---|---|---|---|
-| G1 | `think=False` + limpieza de `</think>` huérfano | qwen3 es un modelo con razonamiento. En la primera corrida devolvía su razonamiento en inglés ("Okay, let's tackle this question…") dentro de la respuesta, lo que la ensucia y la hace 3 a 5 veces más lenta | seg/pregunta; correcta_auto | __ → __ |
-| G2 | Prompt `basico` → `estricto` | Sin instrucciones, el LLM mezcla el contexto con su conocimiento previo (que puede estar desactualizado, p. ej. 87 vs. 90 problemas GES) e inventa cuando la respuesta no está. Se le pide usar solo los fragmentos y una frase fija de abstención | alucinación (preguntas sin respuesta) | __ → __ |
-| G3 | Prompt `estricto` → `equilibrado` | El prompt estricto hizo que el modelo se abstuviera de más (falsa abstención 0,50 en la prueba anterior). Se separa "no inventar datos" de "no responder" y se pide combinar fragmentos | falsa_abst (dev) | __ → __ |
-| G4 | Fragmentos numerados con título y cita `[n]` | Permite verificar de qué documento sale cada respuesta (trazabilidad) y ayuda al modelo a no mezclar documentos que se solapan (doc_29/doc_30, doc_32/doc_33) | % respuestas con cita | __ |
-| G5 | `temperature=0`, `seed=42` | Reproducibilidad: misma pregunta, misma respuesta | — | — |
-| G6 | Comparar closed-book / RAG / oráculo | Separa errores de **recuperación** (oráculo bien, RAG mal) de errores de **generación** (oráculo mal) | correctas (anotación) | ver tabla |
-| G7 | qwen3:4b vs. gemma3:4b | Los dos modelos recomendados; se elige por exactitud, alucinación y tiempo | correctas, alucinaciones, seg/pregunta | ver tabla |
+| G1 | `qwen3:4b` → `qwen3:4b-instruct` (misma familia y tamaño, versión sin razonamiento) | `qwen3:4b` es un modelo "thinking": aun con `think=False` escribía su razonamiento en inglés ("Okay, the user is asking…") antes de responder. Eso ensucia la respuesta y la hace muy lenta | segundos por pregunta (prueba "capital de Chile") | **74,6 s → 3,2 s** |
+| G2 | Limpieza de `<think>…</think>` y de `</think>` huérfano en `limpiar_salida` | Respaldo por si el modelo igual emite razonamiento | — | — |
+| G3 | Prompt `basico` → `estricto` (v1): usar solo los fragmentos, frase fija de abstención, citar `[n]` | Sin reglas, el LLM completa con conocimiento propio e inventa cuando la respuesta no está | alucinación (dev) | ver tabla dev |
+| G4 | Prompt `estricto` → `equilibrado` (v2): responder aunque la info esté en parte o repartida; abstenerse solo si nada trata el tema | El estricto se abstenía de más | correctas (dev) | **3/6 → 4/6** |
+| G5 | Fragmentos numerados `[n] (título) texto` + cita | Trazabilidad: se ve de qué documento sale cada respuesta | — | — |
+| G6 | `temperature=0`, `seed=42`, `num_ctx=8192` | Reproducibilidad; caben k = 4 fragmentos | — | — |
+| G7 | Comparar closed-book / RAG / oráculo | Separar errores de recuperación de errores de generación | correctas (test) | ver tabla |
+| G8 | qwen3:4b-instruct vs. gemma3:4b | Los dos modelos recomendados | correctas, alucinación, seg/pregunta | ver tabla |
 
-### Tabla de respuestas (test, anotación manual)
+### Elección del prompt (dev, qwen3:4b-instruct, BM25, k = 4)
 
-| Modelo | Modo | Correctas | Parciales | Incorrectas | Alucinaciones | Abstenciones correctas | Abstenciones falsas |
-|---|---|---|---|---|---|---|---|
-| qwen3:4b | v0 (prompt básico) | | | | | | |
-| qwen3:4b | closed-book | | | | | | |
-| qwen3:4b | RAG (v2) | | | | | | |
-| qwen3:4b | oráculo | | | | | | |
-| gemma3:4b | closed-book | | | | | | |
-| gemma3:4b | RAG (v2) | | | | | | |
-| gemma3:4b | oráculo | | | | | | |
+| Prompt | Correctas | Parciales | Incorrectas | Falsa abstención | Sin respuesta bien abstenida |
+|---|---|---|---|---|---|
+| estricto (v1) | 3/6 | 1/6 | 2/6 | 0/6 | 1/1 |
+| **equilibrado (v2)** | **4/6** | 0/6 | 2/6 | 0/6 | 1/1 |
 
-Acuerdo entre anotadoras: __ % (kappa = __).
+Se elige **equilibrado**. Las dos incorrectas (d01, d03) son las mismas con ambos prompts.
 
-### Lectura esperada (completar con lo observado)
+### Resultados en test (BM25, oraciones + título, prompt equilibrado, k = 4)
 
-- **closed-book bajo** → el modelo no sabe estos datos chilenos y específicos (plazos, montos,
-  tramos); el RAG es necesario.
-- **oráculo ≫ RAG** → lo que falla es la recuperación (ver tabla de Amara).
-- **oráculo ≈ RAG, ambos bajos** → lo que falla es la generación o el prompt.
-- **alucinaciones en closed-book** en las preguntas sin respuesta (t21–t23) frente a las
-  **abstenciones** con RAG: muestra el efecto del prompt.
+20 preguntas con respuesta + 3 sin respuesta (t21–t23). Etiquetas automáticas.
+
+| Modelo | Modo | Correctas | Parciales | Incorrectas | Abstención falsa | Alucinaciones (de 3) | Abstención correcta (de 3) | s/pregunta |
+|---|---|---|---|---|---|---|---|---|
+| qwen3:4b-instruct | closed-book | 1 | 2 | 6 | 11 | 1 | 2 | 1,6 |
+| qwen3:4b-instruct | **RAG** | **12** | 4 | 2 | 2 | **0** | **3** | 5,9 |
+| qwen3:4b-instruct | oráculo | 13 | 3 | 2 | 2 | 0 | 3 | 5,5 |
+| gemma3:4b | closed-book | 2 | 4 | 6 | 8 | 1 | 2 | 2,6 |
+| gemma3:4b | RAG | 11 | 3 | 3 | 3 | 0 | 3 | 7,5 |
+| gemma3:4b | oráculo | 11 | 6 | 2 | 1 | 0 | 3 | 6,0 |
+
+Línea base de prompt (mismo recuperador, prompt `basico` de la IA, k = 3, qwen3:4b-instruct):
+
+| Prompt | Correctas | Parciales | Incorrectas | Abstención falsa | Alucinaciones (de 3) | s/pregunta |
+|---|---|---|---|---|---|---|
+| basico (IA) | 15 | 3 | 0 | 2 | **1** (t21: inventa el precio de un plan de Isapre) | 14,8 |
+| equilibrado (v2) | 12 | 4 | 2 | 2 | **0** | 5,9 |
+
+### Lectura
+
+1. **El RAG es necesario.** Sin documentos (closed-book), qwen3 acierta 1 de 20 y gemma3 2 de 20:
+   los datos son chilenos, específicos y recientes (tramos, plazos, decreto GES 2025-2028).
+   Con RAG suben a 12 y 11.
+2. **La recuperación ya no es el cuello de botella.** El oráculo (recuperación perfecta) mejora
+   solo 1 pregunta respecto del RAG (13 vs. 12 con qwen3; 11 vs. 11 con gemma3). Esto calza con
+   Hit@5 = 0,95 de BM25 (tabla de Amara). Los errores que quedan son de **generación**:
+   - t02 (edad de las cargas): se abstiene tanto en RAG como en oráculo.
+   - t07 (Dipreca/Capredena) y t11 (Ley de Urgencia "no es gratis"): responden mal aun con el
+     documento correcto. Son preguntas de sí/no con matiz.
+3. **Prompt básico vs. equilibrado: un trade-off.** El básico saca más "correctas" automáticas,
+   pero (a) **alucina** en la pregunta sin respuesta t21 y (b) es 2,5 veces más lento porque da
+   respuestas largas, que la métrica automática premia. Para Lang-Chi, que orienta a personas
+   sobre salud, **inventar un precio es peor que abstenerse**, por lo que se mantiene el
+   prompt equilibrado. Queda como mejora futura bajar sus 2 abstenciones falsas (t02, t15).
+4. **qwen3:4b-instruct > gemma3:4b**: 1 correcta más en RAG, una abstención falsa menos y
+   más rápido (5,9 vs. 7,5 s). Ambos con 0 alucinaciones en RAG.
+5. **Configuración recomendada:** BM25 + fragmentos por oraciones con título + k = 4 + prompt
+   equilibrado + `qwen3:4b-instruct`.
+
+### Cómo se obtuvieron (computador local con Ollama, Mac)
+
+```
+python evaluar.py --configs v1_bm25 v2_bm25 --split dev --modelo qwen3:4b-instruct --salida results/dev_prompts
+python evaluar.py --configs v2_bm25 --modos closed rag oraculo --modelo qwen3:4b-instruct --salida results/qwen3
+python evaluar.py --configs oraciones_bm25 --modelo qwen3:4b-instruct --salida results/prompt_basico
+python evaluar.py --configs v2_bm25 --modos closed rag oraculo --modelo gemma3:4b --salida results/gemma3
+```
+
+Se intentó primero en Colab, pero se agotó la cuota de GPU, y en CPU `qwen3:4b` tardaba
+~75 s por pregunta. Además, varios sitios del gobierno bloquean las descargas desde servidores
+fuera de Chile, por lo que el corpus se armó desde un computador local.
 
 ## Recuperación (Amara)
 
