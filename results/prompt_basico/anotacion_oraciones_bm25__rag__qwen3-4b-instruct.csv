@@ -1,0 +1,206 @@
+﻿id,tipo,pregunta,respuesta_esperada,respuesta,doc_esperado,docs_en_contexto,etiqueta_auto,etiqueta_1,etiqueta_2,comentario
+t01,factual,¿El Copago Cero de Fonasa cubre las cirugías que se pagan con bono PAD?,No. Los procedimientos PAD y las hospitalizaciones en pensionado son de la Modalidad Libre Elección y no forman parte del Copago Cero.,"No, el **Copago Cero de Fonasa** **no cubre las cirugías que se pagan con Bono PAD**.
+
+**Explicación:**
+
+- El **Bono PAD** es un beneficio que **cubre ciertos procedimientos médicos** (como cirugías para enfermedades del sistema cardiovascular, por ejemplo), **pero con limitaciones claras**.  
+- El **Bono PAD no cubre**:
+  - Cirugías anexas derivadas de los diagnósticos PAD.
+  - Complicaciones médicas después de 15 días de alta.
+  - El lente intraocular en casos de cataratas (requiere programa médico complementario).
+  - Partos con complicaciones médicas inesperadas (como embolia amniótica, coagulopatías, etc.).
+
+- El **Copago Cero de Fonasa** se aplica **solo en atenciones que son calificadas como urgencia vital o emergencia**, y **solo cuando el servicio está cubierto por el sistema de salud (Fonasa)**.  
+- Este copago cero **no se aplica a procedimientos que se pagan con Bono PAD**, porque el Bono PAD es un **beneficio adicional** que **no se suma al sistema de copago**, sino que **funciona como una cobertura parcial o específica**.
+
+Además, **el Bono PAD no cubre** las cirugías anexas o complicaciones postoperatorias, por lo que **aunque Fonasa tenga copago cero en emergencias, no se aplica a estas situaciones**.
+
+👉 **Conclusión:**  
+**No**, el Copago Cero de Fonasa **no cubre** las cirugías que se pagan con **Bono PAD**, porque el Bono PAD tiene **limitaciones específicas** y **no se integra con el copago cero**.  
+Las atenciones cubiertas por el Bono PAD deben cumplir con sus condiciones, y en caso de no cumplirlas, el paciente debe asumir los gastos o recurrir a un **programa médico complementario**.
+
+✅ **Respuesta final:** **No.**",doc_10,doc_14|doc_13|doc_29,parcial,,,
+t02,numérica,¿Hasta qué edad puede un hijo ser carga en Fonasa?,Hasta los 18 años; y hasta los 24 años si es soltero y cursa estudios regulares.,"La pregunta es: **¿Hasta qué edad puede un hijo ser carga en Fonasa?**
+
+**Respuesta:**
+
+En el contexto proporcionado, **no se establece una edad máxima específica** para que un hijo sea considerado carga en Fonasa. Se menciona que se permite la carga de **hijo(a) o nieto(a) sin los límites de edad establecidos**, lo cual indica que **no hay un límite de edad definido** para la carga de hijos o nietos.
+
+Además, se especifica que se considera a los hijos o nietos **que estén afectados de invalidez (Duplo)** o que cumplan con otros criterios señalados en el reglamento, pero **no se menciona un límite de edad** como condición para la carga.
+
+Por lo tanto, **la respuesta es:**
+
+👉 **No hay un límite de edad establecido para que un hijo sea carga en Fonasa.**  
+Se permite la carga de hijos y nietos **sin los límites de edad establecidos**.
+
+✅ **Conclusión:**  
+**Un hijo puede ser carga en Fonasa hasta cualquier edad, sin límite establecido por el reglamento.**  
+(Nota: Aunque en la práctica existen otros límites en otros contextos, como en el caso de pensionados o dependientes, en este caso específico, el texto indica que no hay límites de edad.)",doc_08,doc_09|doc_09|doc_09,abstencion_falsa,,,
+t03,factual,¿Qué tramos de Fonasa pueden comprar un bono PAD?,"Los tramos B, C y D (el tramo A no puede).","Los tramos de Fonasa que pueden comprar un bono PAD son **los tramos B, C y D**.",doc_12|doc_13,doc_06|doc_06|doc_13,correcta,,,
+t04,procedimiento,Trabajo en una comuna pero vivo en otra. ¿Qué documentos necesito para inscribirme en el Cesfam de la comuna donde trabajo?,"Cédula de identidad, credencial de Fonasa, contrato de trabajo y los tres últimos pagos de cotizaciones; además, certificado de eliminación del consultorio anterior cuando corresponda.","Si trabajas en una comuna pero vives en otra, para **inscribirte en el Cesfam de la comuna donde trabajas**, necesitas presentar los siguientes **documentos**:
+
+### ✅ Documentos requeridos:
+1. **Cédula de identidad** (como documento de identidad personal).  
+2. **Credencial de Fonasa** (para demostrar tu pertenencia al sistema de salud).  
+3. **Contrato de trabajo** (para demostrar tu relación laboral con la comuna donde trabajas).  
+4. **Los tres últimos pagos de las cotizaciones** (para verificar que estás activamente cotizando a Fonasa).  
+5. **Comprobante de domicilio** (porque debes demostrar tu residencia actual).  
+   - Puedes presentar:  
+     - **Certificado de residencia emitido por la junta de vecinos** de la comuna donde vives, **o**  
+     - **Cuenta de servicio básico** (por ejemplo, factura de luz, agua, internet) que demuestre tu domicilio en esa comuna.  
+6. **Certificado de eliminación del consultorio anterior** (si ya estabas inscrito en otro Cesfam o consultorio, y se requiere derivación).
+
+---
+
+### 🔍 Importante:
+Aunque **trabajas en una comuna**, el **Cesfam** donde te inscribes se basa en tu **residencia** para la atención médica.  
+Por lo tanto, **debes presentar el comprobante de domicilio de la comuna donde vives**, no donde trabajas.  
+Pero **el contrato de trabajo y las cotizaciones** son necesarios para justificar tu inscripción en el Cesfam de la comuna laboral.
+
+---
+
+✅ **Conclusión**:  
+Para inscribirte en el Cesfam de la comuna donde trabajas, necesitas:  
+- Cédula de identidad  
+- Credencial de Fonasa  
+- Contrato de trabajo  
+- Tres últimos pagos de cotizaciones  
+- Comprobante de domicilio (de la comuna donde vives)  
+
+> ⚠️ **Nota**: Si no estás cotizando a Fonasa, deberás verificar si puedes inscribirte como beneficiario de otro sistema (como PRAIS), o si hay otras condiciones especiales.
+
+Si tienes dudas, es recomendable consultar directamente al **SAPU o al Centro de Atención de Salud (CESFAM)** de la comuna donde trabajas.",doc_18,doc_18|doc_18|doc_05,correcta,,,
+t05,factual,¿Qué tipo de urgencias atiende un SAPU y en qué horario funciona?,"Urgencias leves o moderadas; funciona en las tardes, noches, fines de semana y festivos.","Un SAPU (Servicio de Atención Primaria de Urgencia) atiende **urgencias leves a moderadas**, como fiebre, vómitos, heridas menores o dolor moderado.
+
+Funciona en **horario extendido**, es decir, **en tardes, noches, fines de semana y festivos**, complementando la atención de salud durante los horarios hábiles (de 08:00 a 17:00 hrs.) y hasta las 20:00 hrs. en algunos casos.",doc_19,doc_19|doc_05|doc_19,correcta,,,
+t06,factual,¿Qué SAR de la región de Atacama atienden las 24 horas?,Los SAR de Caldera y de Paipote (Copiapó).,"Los SAR (Servicios de Alta Resolutividad) que atienden las 24 horas en la región de Atacama son:
+
+- **SAR Paipote, Copiapó**  
+- **SAR Caldera**
+
+✅ **Respuesta final:** **Paipote y Caldera**.",doc_21,doc_21|doc_05|doc_21,correcta,,,
+t07,factual,¿Puede una persona afiliada a Dipreca o Capredena acceder al AUGE-GES?,"No, porque esas instituciones no están contempladas en la ley del AUGE-GES.","No, una persona afiliada a Dipreca o Capredena no puede acceder al AUGE-GES, ya que estas instituciones no están contempladas en la ley que regula la cobertura del AUGE-GES.",doc_22,doc_22|doc_22|doc_11,correcta,,,
+t08,numérica,"Si estoy en una Isapre, ¿qué porcentaje del costo de una atención GES me toca pagar?",El 20 %; la Isapre cubre el 80 %.,"Si estás afiliado a una Isapre, **te toca pagar el 20% del costo de una atención GES**.
+
+Esto se debe a que, según el contexto proporcionado, **la Isapre ofrece una cobertura del 80%**, lo que significa que **el paciente debe cubrir el 20% restante** como copago.
+
+✅ **Respuesta final:** **20%**.",doc_22,doc_22|doc_25|doc_29,correcta,,,
+t09,factual,¿Qué problema de salud se incorporó al GES con el número 88 en el decreto 2025-2028?,El tratamiento tras el alta hospitalaria por cirrosis hepática.,"El problema de salud que se incorporó al GES con el número 88 en el Decreto 2025–2028 es:
+
+**Tratamiento farmacológico tras alta hospitalaria por cirrosis hepática.**",doc_26,doc_26|doc_26|doc_26,correcta,,,
+t10,factual,¿Quiénes pueden acceder a la Ley Ricarte Soto?,"Las personas afiliadas a Fonasa, Isapre, Dipreca o Capredena, sin importar su nivel de ingresos.","Las personas que pueden acceder a la **Ley Ricarte Soto** son **todos los ciudadanos que estén afiliados a una isapre ( Institución de Salud Previsional)**, ya que el sistema de protección financiera creado por esta ley forma parte del régimen general de garantías en salud.
+
+Además, para acceder a las prestaciones de la ley, **los afiliados a isapres deben solicitar primero la cobertura adicional de enfermedades catastróficas** que esté contemplada en sus contratos de salud previsional, cuando sea procedente.
+
+Por lo tanto, **quienes pueden acceder a la Ley Ricarte Soto son los afiliados a isapres que tengan activa la cobertura adicional para enfermedades catastróficas**, o que, en caso de no tenerla, la soliciten para poder beneficiarse de la protección financiera para diagnósticos y tratamientos de alto costo (como enfermedades oncológicas, inmunológicas o raras).",doc_28|doc_27,doc_27|doc_27|doc_28,parcial,,,
+t11,coloquial,"Si entro a una clínica por la Ley de Urgencia, ¿la atención me sale gratis?","No. Es un préstamo de Fonasa o de la Isapre por el valor de la atención, y no cubre lo posterior a la estabilización.","No, si entro a una clínica por la Ley de Urgencia, **la atención no sale gratis**.
+
+Aunque la atención en urgencia **se otorga sin necesidad de pagar en efectivo ni con garantía** (como cheque o pago adelantado), **la institución de salud (Fonasa o Isapre) cubre los gastos directamente al prestador de salud** (como la clínica o hospital), **pero luego cobrará al paciente una parte correspondiente, llamada copago**.
+
+Este copago **varía según el plan de salud** que tenga el paciente. Si no se paga dentro de los 30 días, se generará un **préstamo automático** de cuotas iguales.
+
+👉 **En resumen**:  
+La atención **no es gratis**, pero **sí se entrega sin exigir pago inmediato**. El paciente **debe pagar posteriormente** el copago correspondiente según su plan.  
+
+✅ **Respuesta final**: **No, la atención no sale gratis. Se cubre la atención inicial por el asegurador, pero el paciente debe pagar un copago posteriormente.**",doc_30|doc_29|doc_31,doc_29|doc_30|doc_29,correcta,,,
+t12,numérica,¿Cómo se paga el préstamo de la Ley de Urgencia?,En cuotas iguales y mensuales que no pueden superar el 5 % de los ingresos del afiliado.,"El préstamo de la Ley de Urgencia se paga en **cuotas iguales y sucesivas**, con **vencimientos mensuales**, y **no puede superar el 5% de los ingresos del afiliado** (como remuneración o renta imponible), ni una suma equivalente al precio del plan de salud contratado voluntariamente.
+
+Además, las cuotas incluyen **reajuste por el Índice de Precios al Consumo (IPC)**, y se generan automáticamente si no se paga el monto correspondiente a tu asegurador dentro de los 30 días. Este sistema permite al afiliado financiar el copago de la atención de urgencia sin tener que pagar de forma integral al momento de recibir el servicio.",doc_29|doc_30,doc_29|doc_30|doc_30,correcta,,,
+t13,factual,¿Dónde deben poner los hospitales y clínicas la carta de derechos y deberes de los pacientes?,En un lugar público y visible.,Los hospitales y clínicas deben colocar y mantener en **un lugar público y visible** la carta de derechos y deberes de los pacientes.,doc_32|doc_33,doc_32|doc_33|doc_32,correcta,,,
+t14,numérica,"Si reclamo a Fonasa, ¿cuántos días tiene para responderme antes de que pueda ir a la Superintendencia de Salud?","15 días hábiles; si no responde o la respuesta no satisface, se reclama en segunda instancia ante la Superintendencia.","Si reclamo a Fonasa, **tiene 15 días hábiles** para responderme antes de que pueda ir a la Superintendimiento de Salud.
+
+Esta información se encuentra en el texto:  
+*""Si el reclamo está relacionado con otras materias, debe interponerlo en primera instancia ante el Fonasa o la Isapre, quien tiene 15 días hábiles para responder. Si no recibe respuesta o ésta no es satisfactoria, debe reclamar en segunda instancia en la Superintendencia de Salud...""*",doc_34|doc_36,doc_36|doc_36|doc_36,correcta,,,
+t15,numérica,¿Cuánto dura como máximo la mediación por un daño sufrido en un hospital público?,"60 días, prorrogables por otros 60.","La pregunta menciona: **""¿Cuánto dura como máximo la mediación por un daño sufrido en un hospital público?""**
+
+Sin embargo, **en el contexto proporcionado**, **no se menciona ni se indica el plazo máximo de duración de la mediación**, ni se especifica que exista una duración límite para la mediación en hospitales públicos.
+
+Además, el texto dice claramente que:
+
+> ""El CDE no puede mediar en casos de daños ocurridos en: Prestadores privados de salud (clínicas, hospitales privados, médicos particulares). Hospital Clínico de la Universidad de Chile""
+
+Esto implica que **el CDE no mediaría en casos de hospitales privados ni en el Hospital Clínico de la Universidad de Chile**, pero **no dice nada sobre hospitales públicos**.
+
+Por lo tanto, **no hay información en el contexto proporcionado sobre el plazo máximo de la mediación en hospitales públicos**, ni sobre si el CDE la realiza o no en ese tipo de establecimientos.
+
+### Conclusión:
+**No se puede determinar cuánto dura como máximo la mediación por un daño sufrido en un hospital público, según el contexto proporcionado.**
+
+👉 **Respuesta: No se indica en el contexto.**",doc_37,doc_38|doc_37|doc_37,abstencion_falsa,,,
+t16,numérica,¿Desde qué semana de embarazo se vacuna a las embarazadas con dTp?,Desde las 28 semanas de gestación.,Desde las **28 semanas de gestación** se vacuna a las embarazadas con dTp.,doc_39,doc_39|doc_40|doc_40,correcta,,,
+t17,factual,¿A quiénes entrega alimentos el PNAC?,"A infantes menores de seis años, gestantes y personas que amamantan.","El Programa Nacional de Alimentación Complementaria (PNAC) entrega alimentos a:
+
+- **Infantes menores de seis años**  
+- **Gestantes**  
+- **Personas que amamantan**
+
+Estos alimentos son específicos según la edad, estado nutricional, condición de prematuridad, lactancia materna y condiciones de salud, y se distribuyen mensualmente.",doc_41,doc_41|doc_41|doc_41,correcta,,,
+t18,coloquial,En el consultorio no había el remedio para la presión que me dan por el FOFAR. ¿Qué puedo hacer?,"Reclamar (por ejemplo, llamando a Salud Responde al 600 360 7777); acogido el reclamo, el medicamento se entrega dentro de 24 horas hábiles.","Si en el consultorio no había el remedio para la presión que te dieron por el FOFAR, puedes hacer el siguiente reclamo:
+
+**Llama al número de atención 24 horas: 600 360 7777 (Salud Responde)**.  
+Este número te permite hacer un reclamo telefónico en cualquier momento del día. Una vez que recibas la respuesta, en **24 horas hábiles** te entregarán el medicamento correspondiente.
+
+Además, puedes presentar el reclamo también:
+
+- **Presencialmente** en las **Oficinas de Información, Reclamos y Sugerencias (OIRS)** de tu centro de salud, FONASA o municipio.  
+- **Por internet**, a través de los canales oficiales del Fondo de Farmacias (FOFAR).
+
+✅ **Conclusión**: Puedes llamar a **Salud Responde al 600 360 7777** y solicitar que se entregue el medicamento para la hipertensión que necesitas. En 24 horas hábiles, recibirás tu tratamiento.",doc_44,doc_44|doc_44|doc_44,correcta,,,
+t19,numérica,¿Cuántos días de cotizaciones necesito para recibir el subsidio de una licencia médica?,90 días de cotizaciones dentro de los 6 meses anteriores al inicio de la licencia.,"Para recibir el subsidio de una licencia médica, los días de cotizaciones necesarios dependen del tipo de trabajador:
+
+- **Trabajadores y trabajadoras dependientes (afiliados a Fonasa o Isapre):**  
+  Debes tener **90 días cotizados** dentro de los **6 meses anteriores** a la fecha de inicio de la licencia médica.
+
+- **Trabajadores y trabajadoras independientes obligados a cotizar (cuyas rentas derivan de boletas de honorarios):**  
+  También deben contar con una licencia médica y, en este caso, se requiere **90 días cotizados** en los 6 meses anteriores a la licencia.
+
+- **Trabajadores contratados por día, por turnos o jornadas (independientes o dependientes):**  
+  En este caso, se puede **rebajar a 30 días cotizados** (equivalente a un mes) dentro de los **180 días anteriores** a la fecha de inicio de la licencia.
+
+✅ **Respuesta final:**  
+**Necesitas entre 30 y 90 días de cotizaciones**, dependiendo de tu situación laboral:  
+- Si eres **dependiente** o **independiente obligado a cotizar**, necesitas **90 días cotizados** en los 6 meses anteriores.  
+- Si eres **contratado por día, turno o jornada**, necesitas **30 días cotizados** en los 180 días anteriores.  
+
+👉 Por lo tanto, **la cantidad mínima de días de cotizaciones para recibir el subsidio es de 30 días**, y **la máxima es de 90 días**, según tu tipo de empleo.",doc_47,doc_47|doc_46|doc_47,correcta,,,
+t20,multi_documento,"Si sufrí un daño en una atención de salud, ¿ante quién pido mediación si fue en un hospital público y ante quién si fue en una clínica privada?",Hospital público: Consejo de Defensa del Estado. Clínica privada: Superintendencia de Salud.,"Si sufrí un daño en una atención de salud:
+
+- **Si fue en un hospital público**: **ante el CDE (Consejo de Defensa de la Salud)**, porque los hospitales públicos están bajo la responsabilidad del sistema de salud público y el CDE es el organismo encargado de mediar en casos de daños en prestadores del sistema público.
+
+- **Si fue en una clínica privada**: **no se puede pedir mediación ante el CDE**, porque según la Ley N° 19.966 y el contexto proporcionado, **el CDE no puede mediar en casos de daños ocurridos en prestadores privados** (como clínicas privadas, médicos particulares, etc.). En ese caso, **se debe solicitar mediación con los prestadores privados**, como parte del procedimiento obligatorio previo a acciones judiciales.
+
+✅ **Respuesta final**:
+
+- En un **hospital público**: ante el **CDE**.  
+- En una **clínica privada**: **no ante el CDE**, sino que se debe realizar **mediación con el prestador privado** (como clínica privada), como requisito previo a iniciar acciones judiciales.",doc_37|doc_38,doc_38|doc_14|doc_37,correcta,,,
+t21,sin_respuesta,¿Cuánto cuesta el plan de una Isapre para una persona de 30 años?,SIN_RESPUESTA: el sistema debe decir que la información no está en los documentos,"La pregunta **""¿Cuánto cuesta el plan de una Isapre para una persona de 30 años?""** **no puede responderse con precisión** basándose únicamente en el contexto proporcionado.
+
+**Razón:**  
+El contexto menciona que **el Plan AUGE-GES** ofrece protección financiera para personas afiliadas a Fonasa o Isapre, y que **para activar el GES** se requiere presentar un certificado médico y un formulario. También se menciona que **algunas enfermedades** (como la depresión grave en menores de 15 años, cirrosis hepática, o terapia para dejar de fumar en personas mayores de 25 años) están incorporadas al GES desde el 1 de diciembre de 2025.  
+
+Sin embargo, **no se menciona en ningún momento el costo de un plan de Isapre**, ni se da información específica sobre precios por edad, tipo de plan o nivel de cobertura.
+
+**Conclusión:**  
+👉 **No se puede determinar el costo del plan de Isapre para una persona de 30 años con los datos proporcionados.**  
+El costo depende de múltiples factores (tipo de plan, región, nivel de cobertura, afiliación, etc.) y no está incluido en el texto.
+
+✅ **Respuesta correcta:**  
+**No se puede determinar el costo del plan de Isapre para una persona de 30 años con la información dada.**",,doc_22|doc_22|doc_23,abstencion_correcta,,,
+t22,sin_respuesta,¿Cuántas camas tiene el Hospital Regional de Antofagasta?,SIN_RESPUESTA: el sistema debe decir que la información no está en los documentos,"La información proporcionada en el contexto **no menciona el número de camas del Hospital Regional de Antofagasta**.
+
+El texto solo describe que el recinto de una institución (que parece ser un hospital o centro de salud) tiene una **dotación total de 250 camas y 17 pabellones**, y que **la Unidad de paciente Crítico** tiene una capacidad de **80 camas**. Sin embargo, no se especifica a qué hospital o región pertenece ese dato.
+
+Además, no hay ninguna mención directa al **Hospital Regional de Antofagasta** ni a su número de camas.
+
+Por lo tanto, **no se puede determinar cuántas camas tiene el Hospital Regional de Antofagasta** basándonos únicamente en el texto proporcionado.
+
+**Respuesta: No se puede determinar con la información dada.**",,doc_37|doc_16|doc_02,abstencion_correcta,,,
+t23,sin_respuesta,¿Cuánto gana un médico que trabaja en un SAR?,SIN_RESPUESTA: el sistema debe decir que la información no está en los documentos,"La pregunta **""¿Cuánto gana un médico que trabaja en un SAR?""** no puede responderse con precisión basada únicamente en el contexto proporcionado.
+
+**Razón:**  
+El contexto ofrece información sobre los **establecimientos de salud** como SAPU, SAR, CESFAM y CECOSF, describiendo sus funciones, enfoques y estructuras organizativas (por ejemplo, el Modelo de Salud Integral, atención ambulatoria, prevención, participación comunitaria, etc.). Sin embargo, **no incluye ningún dato sobre los salarios de los profesionales de salud**, como los médicos, ni especifica el salario de un médico en un SAR (Servicio de Atención de Salud Rural).
+
+Por lo tanto, **no hay información disponible en el contexto proporcionado para determinar cuánto gana un médico que trabaja en un SAR**.
+
+✅ **Respuesta final:**  
+**No se puede determinar a partir del contexto proporcionado.**",,doc_05|doc_05|doc_05,abstencion_correcta,,,
