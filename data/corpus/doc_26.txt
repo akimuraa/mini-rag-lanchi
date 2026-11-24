@@ -1,0 +1,238 @@
+Informe de Glosas 2026: Proceso GES 2025-2028
+
+1
+
+2026
+
+Ministerio de Salud
+
+Subsecretaría de Salud Pública
+
+INFORME DE GLOSAS
+SUBSECRETARÍA DE SALUD PÚBLICA
+ENERO 2026
+
+ENERO 2026
+
+2
+
+Contenido
+
+Glosa 6 “Sistema de Garantías Explícitas en Salud” ............ 3
+Anexo 1 5
+
+3
+
+Glosa 6 “Sistema de Garantías Explícitas en Salud”
+
+El Ministerio de Salud deberá publicar en su página web, todos los informes que se detallan más
+adelante y comunicará de ello a la Comisión Especial Mixta de Presupuestos, a la Comisión de
+Salud del Senado, a la Comisión de Salud de la Cámara de Diputados, a todos los Departamentos
+de Salud Municipales, al Servicio Nacional de Menores y/o Servicio Nacional de Protección
+Especializada a la Niñez y Adolescencia y a la Contraloría General de la República. Los informes
+deberán publicarse trimestralmente, salvo en aquellos casos donde se indique algo distinto, y
+contener un desglose por especialidades y patologías y características de los pacientes, según
+corresponda, comparada con igual período del año anterior.
+
+h) Informe anual de patologías que se encuentran evaluadas para ser incorporadas al sistema de
+Garantías Explícitas en Salud que se encuentren en proceso de evaluación o ya evaluadas; dicho
+informe deberá ser remitido durante el mes de enero, con la información correspondiente al año
+calendario anterior.
+
+Antecedentes
+
+La Ley N° 19.966 establece un Régimen General de Garantías en Salud, que incorpora las Garantías
+Explícitas en Salud (GES) en sus dimensiones de acceso, calidad, protección financiera y
+oportunidad, las cuales deben ser otorgadas respecto de un conjunto priorizado de problemas de
+salud (PS) definidos en el decreto supremo correspondiente. En este marco, el Fondo Nacional de
+Salud (FONASA) y las Instituciones de Salud Previsional (ISAPRES) están obligados a dar
+cumplimiento a dichas garantías respecto de sus respectivos beneficiarios.
+
+Asimismo, la Ley N° 19.966 dispone que las prestaciones garantizadas deben ser actualizadas cada
+tres años, ya sea mediante la incorporación de nuevos problemas de salud o a través de la inclusión
+o modificación de prestaciones asociadas a los PS vigentes.
+
+Proceso de priorización decreto GES periodo 2025-2028
+
+Para el proceso de modificación de los problemas de salud vigentes correspondiente al período
+2025–2028, fue necesario definir un método de priorización que asegurara transparencia y que
+considerara los requerimientos y aportes de los distintos actores involucrados.
+
+En relación con la incorporación de nuevos problemas de salud, la normativa establece la aplicación
+de criterios tales como la relevancia epidemiológica; por ejemplo, la carga de enfermedad medida
+a través del indicador de Años de Vida Ajustados por Discapacidad (AVISA), la factibilidad de
+implementación en la red asistencial, la alineación con la Estrategia Nacional de Salud y la
+disponibilidad de tratamientos respaldados por evidencia científica, considerando además, en la
+medida de lo posible, las preferencias de la población.
+
+Actualmente, este proceso se encuentra finalizado con la publicación del Decreto Supremo N° 29,
+que establece el Régimen de Garantías Explícitas en Salud (GES) para el período 2025–2028, donde
+se incorporaron tres problemas de salud nuevos, los cuales son:
+
+PS 88. Tratamiento farmacológico tras alta hospitalaria por cirrosis hepática
+
+4
+
+PS 89. Tratamiento hospitalario para personas menores de 15 años con depresión grave
+refractaria o psicótica con riesgo suicida.
+PS 90. Cesación del consumo de tabaco en personas de 25 años y más.
+
+Asimismo, se modificaron 11 problemas de salud vigentes. El detalle del proceso puede ser revisado
+en el Anexo N° 1.
+
+Proceso de priorización decreto GES periodo 2028-2031
+
+Posterior a la finalización del Decreto GES 2025–2028, durante el año 2026 se dio inicio al proceso
+de priorización correspondiente al próximo Decreto GES 2028–2031. En este contexto, a la fecha no
+se dispone aún de una metodología de priorización definida, ni de un ranking de priorización de
+problemas de salud, tanto nuevos como vigentes.
+
+Este proceso se encuentra actualmente en una etapa inicial.
+
+5
+
+Anexo 1: Proceso priorización decreto GES 2025-2028 (Finalizado)
+
+Método de priorización para la actualización de PS vigentes.
+
+Para la priorización GES87 (87 PS vigentes) se establecieron 5 criterios con sus respectivas
+ponderaciones. Se aplicaron los criterios a los 87 problemas de salud actualmente garantizados y
+los valores se normalizaron a un rango de 0 a 100. Las variables normalizadas se ponderaron según
+los porcentajes consensuados previamente en la mesa de decreto y Consejo Consultivo GES. Con lo
+anterior, se generó un ranking de problemas de salud.
+
+Los criterios aplicados fueron:
+• Años transcurridos desde la incorporación a GES o año de última modificación: Se
+definió el número de años en el que se incorporó el PS a GES o la última modificación. El
+rango fue desde 18 años para PS que fueron incorporados en el primer decreto del 2005 y
+que no habían sido actualizados nunca, hasta 1 año para PS incorporados en 2022. El peso
+relativo de esta variable fue de 51%.
+• Cobertura historia natural de la enfermedad: Se usó para identificar aquellos PS que
+presentan todas las intervenciones sanitarias (IS); sospecha, confirmación, tratamiento,
+seguimiento y rehabilitación. Aquellos PS que contasen con IS para todas las etapas de la
+enfermedad recibieron puntaje 0, los que tenían más de 2 IS garantizadas tuvieron puntaje
+1, aquellos que tenían sólo 1 IS garantizada tuvieron puntaje 2. La ponderación para este
+criterio fue de 21%.
+• Solicitudes ciudadanas 2018-2022: Aquellos PS que tuvieron solicitudes o
+requerimiento formales por medio de OIRS, transparencias, Congreso y ley de lobby,
+tuvieron puntaje de 1 y 0 para aquellos que no tenían solicitudes. El peso relativo de esta
+variable fue de 15%.
+• Carga de enfermedad: En esta variable se usó la carga medida en AVISA, según los
+datos del Institute of Health Metrics. La escala considerada fue de 1 a 8 según el nivel de
+carga de enfermedad identificado, siendo 8 el más alto. El peso relativo para esta variable
+fue de 13%.
+• Prioridades de la autoridad o Consejo Consultivo: El presente criterio tuvo
+ponderación de 100% en el método multicriterio puesto que son PS que la autoridad había
+priorizado: PS salud mental, brechas etarias e incorporación de subgrupos en PS
+garantizados.
+
+Dichos criterios fueron presentados en el Consejo Consultivo; instancia de carácter técnico, cuyo
+objetivo es asesorar al Ministerio de Salud en todas las materias relacionadas con el análisis,
+evaluación y revisión de las Garantías Explícitas en Salud. Está conformado por representantes
+de la Academia Chilena de Medicina, de las Facultades de Medicina, de las Facultades de
+Economía o Administración, de las Facultades de Química y Farmacia y miembros designados
+por el presidente de la República. Asimismo, fue presentado a la mesa de trabajo GES, en la
+cual se reúnen representantes del Ministerio de Salud, (División Jurídica, División de Atención
+Primaria y División de Gestión de la Red Asistencial - Subsecretaría de Redes Asistenciales,
+División de Prevención y Control de Enfermedades y División de Planificación Sanitaria –
+Subsecretaria de Salud Pública), Fondo Nacional de Salud (FONASA), Superintendencia de Salud,
+Central Nacional de Abastecimiento y del Instituto de salud pública, con el objetivo de ir
+analizando las materias relativas a la incorporación de prestaciones y la implementación de
+estas, según el ámbito de los actores antes detallados
+
+6
+
+Determinación del número de PS a revisar
+
+Para la definición de los problemas de salud a actualizar se incorporaron además del ranking,
+las solicitudes efectuadas por equipos técnicos de la División de Gestión de la Red Asistencial
+Subsecretaría de Redes Asistenciales (DIGERA) y División de Prevención y Control de
+Enfermedades – Subsecretaria de Salud Pública (DIPRECE), y los PS que actualmente tienen
+cobertura en la Ley 20.850 Ricarte Soto. Para estos últimos se realizó el diseño y construcción
+de canastas para evaluar su posible traspaso a GES. En ese sentido, se trabajó en la actualización
+de 46 problemas de salud vigentes (26 Definidos por Ranking – 15 solicitados por equipos
+técnicos y 5 por traspasos LRS-GES). El detalle se encuentra en tabla 1.
+
+Problemas de salud nuevos
+
+Método de priorización para la evaluación de PS nuevos.
+
+Para definir los nuevos problemas de salud que ingresan al proceso de análisis - definido por la Ley
+y su reglamento-, para su posible incorporación en el decreto GES 2025-2028, se consideraron las
+prioridades de la autoridad, establecidas mediante el programa de gobierno vigente y aquellas
+requerimientos de otros proyectos de Ley en trámite legislativo que incluyen análisis de
+incorporación de prestaciones al GES (como por ejemplo Trastorno del espectro autista y dolor
+crónico y cuidados paliativos). Además, se consideraron requerimientos realizados por la sociedad
+civil mediante solicitudes ciudadanas (OIRS-Transparencias-cartas a la autoridad) y requerimientos
+de la Cámara de diputados, Senado y Presidencia.
+
+Es importante señalar que, terminado este proceso de elaboración de propuestas, las
+modificaciones a problemas de salud vigentes y los problemas de salud nuevos, son incluidos en el
+Estudio de Verificación de Costos Esperados (EVC) para, de forma posterior, avanzar a las siguientes
+etapas de este proceso, el que culmina con la incorporación de garantías a los beneficios de la Ley.
+Por lo tanto, su sola evaluación, no asegura la incorporación de las solicitudes al decreto respectivo.
+
+Los PS nuevos propuestos son:
+N° Problemas de salud nuevo a evaluar Estado de evaluación
+88 Endometriosis en personas de 15 años y más En proceso de evaluación de costos esperados
+89 Espondilitis anquilosante en personas de 15
+años y más
+En proceso de evaluación de costos esperados
+90 Consumo de tabaco en personas de 15 años y
+más
+En proceso de evaluación de costos esperados
+91 Cirrosis hepática En proceso de evaluación de costos esperados
+92 Abordaje integral del dolor crónico no
+oncológico en personas de 45 y más años
+En proceso de evaluación de costos esperados
+93 Trastorno del espectro autista En proceso de evaluación de costos esperados
+94 Depresión en personas menores de 15 años En proceso de evaluación de costos esperados
+95 Tratamiento Quirúrgico Endoprótesis de
+rodilla en personas de 65 años y más con
+artrosis de rodilla con limitación funcional
+severa
+En proceso de evaluación de costos esperados
+
+7
+
+Implementación operativa
+
+La evaluación de cada problema de salud nuevo fue coordinada por profesionales del Departamento
+de Coordinación de Garantías y Prestaciones en Salud de la División de Planificación Sanitaria,
+perteneciente a la Subsecretaría de Salud Pública. Las reuniones de trabajo fueron coordinadas y
+lideradas por un profesional de la División de Prevención y Control de Enfermedades de la
+Subsecretaria de Salud Pública, definido por la jefatura y con especialidad en el problema de salud
+en trabajo.
+
+En estas reuniones participaron representantes de la División de Atención Primaria y División de
+Gestión de la Red Asistencial de la Subsecretaría de Redes Asistenciales del Ministerio de Salud,
+asesorados, además, por profesionales del Fondo Nacional de Salud (FONASA), la Superintendencia
+de Salud y representantes técnicos de sociedades médicas relacionadas con el problema de salud
+analizado.
+
+Ejercicio de priorización de PS nuevos
+El ejercicio de priorización de los nuevos problemas de salud se realizó en enero de 2025. Dado que
+los recursos son limitados y que la priorización de estos problemas dependerá del marco
+presupuestario disponible, esta propuesta se presenta de manera objetiva y transparente. Se basa
+en un “análisis multicriterio” que integra criterios epidemiológicos, preferencias sociales, impacto
+en la red asistencial y equidad.
+El objetivo principal es establecer una priorización técnica de los ocho problemas de salud, que
+funcione como un insumo clave para que la Autoridad pueda tomar decisiones informadas en el
+ámbito de la política pública. Los detalles de este análisis se encuentran en la tabla 2.
+El proceso incluyó dos etapas de votación. En la primera, se definió la ponderación asignada a cada
+criterio. En la segunda, se realizó una votación por variable, en la cual se evaluó cada problema de
+salud en una escala de 1 a 7. Los resultados de esta segunda votación fueron ponderados según las
+ponderaciones obtenidas en la primera etapa, lo que permitió calcular los puntajes finales y
+establecer el ranking de los problemas de salud. Los detalles de las votaciones se presentan en las
+tablas 3 y 4.
+Resultados priorización
+N° Problemas de salud nuevo a evaluar
+1 Tratamiento quirúrgico endoprótesis de rodilla en personas de 65 y más con artrosis de
+rodilla con limitación funcional severa
+2 Depresión en menores de 15 años
+3 Abordaje integral del dolor crónico no oncológico en personas de 45 y más años
+4 Endometriosis en personas de 15 años y más
+5 Cirrosis hepática
+6 Consumo de tabaco en personas de 15 años y más
+7 Espondilitis anquilosante en personas de 15 años y más
+8 Trastorno del espectro autista (TEA)

@@ -58,3 +58,5 @@ Acuerdo entre anotadoras: __ % (kappa = __).
 | D1 | 48 documentos oficiales sobre el sistema de salud | Tema útil para la población chilena; fuentes verificables |
 | D2 | Separación dev (7) / test (23) | Ajustar prompts y parámetros sin "ver" el test |
 | D3 | 4 preguntas sin respuesta | Medir alucinación y abstención |
+| D4 | Corpus final de 40 documentos | De los 48 de `metadata.csv` no se pudieron obtener doc_01, 03, 27, 29, 31, 34, 35 y 43. Ninguna pregunta queda sin documento: t10, t11, t12 y t14 tienen otro documento esperado que sí está |
+| D5 | doc_21 corregido | Convertido de UTF-16 a UTF-8. Al validar la línea base, la v0 se caía. Se convertía el texto en basura sin avisar y el documento quedaba casi sin palabras para TF-IDF y BM25 | 
