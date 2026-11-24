@@ -1,4 +1,4 @@
 config,modo,modelo,recuperador,chunking,k,prompt,n_preguntas,n_fragmentos,hit@1,hit@3,hit@5,hit@k,MRR,correcta_auto,parcial_auto,falsa_abst,abstencion_ok,alucinacion,seg_por_pregunta,seg_indice
-v2_bm25,closed,gemma3:4b,bm25,oraciones,4,equilibrado,23,931,0.8,0.9,0.95,0.95,0.854,0.1,0.2,0.4,0.667,0.333,3.6,0.1
-v2_bm25,rag,gemma3:4b,bm25,oraciones,4,equilibrado,23,931,0.8,0.9,0.95,0.95,0.854,0.55,0.15,0.15,1.0,0.0,7.9,0.1
-v2_bm25,oraculo,gemma3:4b,bm25,oraciones,4,equilibrado,23,931,0.8,0.9,0.95,0.95,0.854,0.6,0.2,0.05,1.0,0.0,5.9,0.1
+v2_bm25,closed,gemma3:4b,bm25,oraciones,4,equilibrado,23,900,0.8,0.95,0.95,0.95,0.858,0.1,0.2,0.4,0.667,0.333,3.8,0.1
+v2_bm25,rag,gemma3:4b,bm25,oraciones,4,equilibrado,23,900,0.8,0.95,0.95,0.95,0.858,0.55,0.15,0.15,1.0,0.0,6.9,0.1
+v2_bm25,oraculo,gemma3:4b,bm25,oraciones,4,equilibrado,23,900,0.8,0.95,0.95,0.95,0.858,0.55,0.3,0.05,1.0,0.0,5.9,0.1

@@ -1,25 +1,20 @@
 ﻿id,tipo,pregunta,respuesta_esperada,respuesta,doc_esperado,docs_en_contexto,etiqueta_auto,etiqueta_1,etiqueta_2,comentario
-t01,factual,¿El Copago Cero de Fonasa cubre las cirugías que se pagan con bono PAD?,No. Los procedimientos PAD y las hospitalizaciones en pensionado son de la Modalidad Libre Elección y no forman parte del Copago Cero.,"No, el **Copago Cero de Fonasa** **no cubre las cirugías que se pagan con Bono PAD**.
+t01,factual,¿El Copago Cero de Fonasa cubre las cirugías que se pagan con bono PAD?,No. Los procedimientos PAD y las hospitalizaciones en pensionado son de la Modalidad Libre Elección y no forman parte del Copago Cero.,"No, el **Copago Cero de Fonasa** no cubre las cirugías que se pagan con **Bono PAD**.
 
 **Explicación:**
 
-- El **Bono PAD** es un beneficio que **cubre ciertos procedimientos médicos** (como cirugías para enfermedades del sistema cardiovascular, por ejemplo), **pero con limitaciones claras**.  
-- El **Bono PAD no cubre**:
-  - Cirugías anexas derivadas de los diagnósticos PAD.
-  - Complicaciones médicas después de 15 días de alta.
-  - El lente intraocular en casos de cataratas (requiere programa médico complementario).
-  - Partos con complicaciones médicas inesperadas (como embolia amniótica, coagulopatías, etc.).
+- El **Bono PAD** es un beneficio específico que cubre ciertos procedimientos médicos relacionados con enfermedades del sistema cardiovascular (como el PAD – enfermedad arterial periférica), pero **no cubre** cirugías anexas, complicaciones post-operatorias después de 15 días, lentes intraoculares en cataratas ni partos con complicaciones médicas.
+- El **Copago Cero de Fonasa** es un beneficio que permite acceso gratuito a servicios en el sistema público de salud (como AUGE/GES, urgencias, medicamentos, cirugías bariátricas, fertilización in vitro, etc.) **para personas beneficiarias de Fonasa en tramos C y D**.
+- Sin embargo, **el Copago Cero de Fonasa no se aplica a servicios que ya están cubiertos por el Bono PAD**, ni a procedimientos que requieren un programa médico complementario.
 
-- El **Copago Cero de Fonasa** se aplica **solo en atenciones que son calificadas como urgencia vital o emergencia**, y **solo cuando el servicio está cubierto por el sistema de salud (Fonasa)**.  
-- Este copago cero **no se aplica a procedimientos que se pagan con Bono PAD**, porque el Bono PAD es un **beneficio adicional** que **no se suma al sistema de copago**, sino que **funciona como una cobertura parcial o específica**.
+Por lo tanto, **el Copago Cero de Fonasa no cubre las cirugías que se pagan con Bono PAD**, ya que:
 
-Además, **el Bono PAD no cubre** las cirugías anexas o complicaciones postoperatorias, por lo que **aunque Fonasa tenga copago cero en emergencias, no se aplica a estas situaciones**.
+1. El Bono PAD es un beneficio específico y no se superpone con el Copago Cero.
+2. Las cirugías cubiertas por el Bono PAD pueden no estar incluidas en el alcance del Copago Cero.
+3. El Bono PAD tiene límites claros (como no cubrir complicaciones post-operatorias o cirugías anexas), y el Copago Cero no reemplaza ni amplía esos límites.
 
-👉 **Conclusión:**  
-**No**, el Copago Cero de Fonasa **no cubre** las cirugías que se pagan con **Bono PAD**, porque el Bono PAD tiene **limitaciones específicas** y **no se integra con el copago cero**.  
-Las atenciones cubiertas por el Bono PAD deben cumplir con sus condiciones, y en caso de no cumplirlas, el paciente debe asumir los gastos o recurrir a un **programa médico complementario**.
-
-✅ **Respuesta final:** **No.**",doc_10,doc_14|doc_13|doc_29,parcial,,,
+✅ **Respuesta final:**  
+**No, el Copago Cero de Fonasa no cubre las cirugías que se pagan con Bono PAD.**",doc_10,doc_14|doc_13|doc_10,parcial,,,
 t02,numérica,¿Hasta qué edad puede un hijo ser carga en Fonasa?,Hasta los 18 años; y hasta los 24 años si es soltero y cursa estudios regulares.,"La pregunta es: **¿Hasta qué edad puede un hijo ser carga en Fonasa?**
 
 **Respuesta:**
@@ -80,33 +75,55 @@ t06,factual,¿Qué SAR de la región de Atacama atienden las 24 horas?,Los SAR d
 
 ✅ **Respuesta final:** **Paipote y Caldera**.",doc_21,doc_21|doc_05|doc_21,correcta,,,
 t07,factual,¿Puede una persona afiliada a Dipreca o Capredena acceder al AUGE-GES?,"No, porque esas instituciones no están contempladas en la ley del AUGE-GES.","No, una persona afiliada a Dipreca o Capredena no puede acceder al AUGE-GES, ya que estas instituciones no están contempladas en la ley que regula la cobertura del AUGE-GES.",doc_22,doc_22|doc_22|doc_11,correcta,,,
-t08,numérica,"Si estoy en una Isapre, ¿qué porcentaje del costo de una atención GES me toca pagar?",El 20 %; la Isapre cubre el 80 %.,"Si estás afiliado a una Isapre, **te toca pagar el 20% del costo de una atención GES**.
+t08,numérica,"Si estoy en una Isapre, ¿qué porcentaje del costo de una atención GES me toca pagar?",El 20 %; la Isapre cubre el 80 %.,"Si estás afiliado a una **Isapre**, **te toca pagar el 20% del costo de una atención GES**.
 
-Esto se debe a que, según el contexto proporcionado, **la Isapre ofrece una cobertura del 80%**, lo que significa que **el paciente debe cubrir el 20% restante** como copago.
+**Explicación:**
 
-✅ **Respuesta final:** **20%**.",doc_22,doc_22|doc_25|doc_29,correcta,,,
+Según el contexto proporcionado:
+
+- Las **Isapres** ofrecen una **cobertura del 80%** en el GES, lo que significa que **el paciente debe pagar el 20% restante**.
+- Esta parte del costo (el 20%) es lo que debes cubrir como beneficiario o beneficiaria.
+
+Por lo tanto, **la respuesta es: 20%**. ✅",doc_22,doc_22|doc_25|doc_23,correcta,,,
 t09,factual,¿Qué problema de salud se incorporó al GES con el número 88 en el decreto 2025-2028?,El tratamiento tras el alta hospitalaria por cirrosis hepática.,"El problema de salud que se incorporó al GES con el número 88 en el Decreto 2025–2028 es:
 
 **Tratamiento farmacológico tras alta hospitalaria por cirrosis hepática.**",doc_26,doc_26|doc_26|doc_26,correcta,,,
-t10,factual,¿Quiénes pueden acceder a la Ley Ricarte Soto?,"Las personas afiliadas a Fonasa, Isapre, Dipreca o Capredena, sin importar su nivel de ingresos.","Las personas que pueden acceder a la **Ley Ricarte Soto** son **todos los ciudadanos que estén afiliados a una isapre ( Institución de Salud Previsional)**, ya que el sistema de protección financiera creado por esta ley forma parte del régimen general de garantías en salud.
+t10,factual,¿Quiénes pueden acceder a la Ley Ricarte Soto?,"Las personas afiliadas a Fonasa, Isapre, Dipreca o Capredena, sin importar su nivel de ingresos.","Quienes pueden acceder a la Ley Ricarte Soto son:
 
-Además, para acceder a las prestaciones de la ley, **los afiliados a isapres deben solicitar primero la cobertura adicional de enfermedades catastróficas** que esté contemplada en sus contratos de salud previsional, cuando sea procedente.
+Toda persona beneficiaria del **Fonasa** o de una **Isapre** que presente una enfermedad incluida entre los **80 problemas de salud o patologías** establecidos en el **AUGE-GES** (Sistema de Garantías Explícitas en Salud).
 
-Por lo tanto, **quienes pueden acceder a la Ley Ricarte Soto son los afiliados a isapres que tengan activa la cobertura adicional para enfermedades catastróficas**, o que, en caso de no tenerla, la soliciten para poder beneficiarse de la protección financiera para diagnósticos y tratamientos de alto costo (como enfermedades oncológicas, inmunológicas o raras).",doc_28|doc_27,doc_27|doc_27|doc_28,parcial,,,
-t11,coloquial,"Si entro a una clínica por la Ley de Urgencia, ¿la atención me sale gratis?","No. Es un préstamo de Fonasa o de la Isapre por el valor de la atención, y no cubre lo posterior a la estabilización.","No, si entro a una clínica por la Ley de Urgencia, **la atención no sale gratis**.
+Además, esta ley otorga una **garantía de protección financiera** que permite cancelar el copago en los siguientes porcentajes:
 
-Aunque la atención en urgencia **se otorga sin necesidad de pagar en efectivo ni con garantía** (como cheque o pago adelantado), **la institución de salud (Fonasa o Isapre) cubre los gastos directamente al prestador de salud** (como la clínica o hospital), **pero luego cobrará al paciente una parte correspondiente, llamada copago**.
+- **0%** para afiliados del **Fonasa A y B**  
+- **10%** para afiliados del **grupo C**  
+- **20%** para afiliados del **grupo D**  
+- Y para afiliados a **Isapres**
 
-Este copago **varía según el plan de salud** que tenga el paciente. Si no se paga dentro de los 30 días, se generará un **préstamo automático** de cuotas iguales.
+Por lo tanto, **cualquier persona afiliada a Fonasa o Isapre** que tenga una de las 80 enfermedades cubiertas por el AUGE-GES puede acceder a la protección financiera ofrecida por la Ley Ricarte Soto.",doc_28|doc_27,doc_28|doc_28|doc_25,parcial,,,
+t11,coloquial,"Si entro a una clínica por la Ley de Urgencia, ¿la atención me sale gratis?","No. Es un préstamo de Fonasa o de la Isapre por el valor de la atención, y no cubre lo posterior a la estabilización.","No, si entras a una clínica por la **Ley de Urgencia**, la atención **no sale gratis**.
 
-👉 **En resumen**:  
-La atención **no es gratis**, pero **sí se entrega sin exigir pago inmediato**. El paciente **debe pagar posteriormente** el copago correspondiente según su plan.  
+La **Ley de Urgencia** no es un beneficio gratuito. Es un **préstamo** que la institución de salud a la que estás afiliado (Fonasa o Isapre) otorga para cubrir el costo de la atención médica en unidades de urgencia, cuando se presenta una condición que representa un riesgo de muerte o una secuela grave.
 
-✅ **Respuesta final**: **No, la atención no sale gratis. Se cubre la atención inicial por el asegurador, pero el paciente debe pagar un copago posteriormente.**",doc_30|doc_29|doc_31,doc_29|doc_30|doc_29,correcta,,,
-t12,numérica,¿Cómo se paga el préstamo de la Ley de Urgencia?,En cuotas iguales y mensuales que no pueden superar el 5 % de los ingresos del afiliado.,"El préstamo de la Ley de Urgencia se paga en **cuotas iguales y sucesivas**, con **vencimientos mensuales**, y **no puede superar el 5% de los ingresos del afiliado** (como remuneración o renta imponible), ni una suma equivalente al precio del plan de salud contratado voluntariamente.
+**¿Qué significa esto en términos de costos?**
 
-Además, las cuotas incluyen **reajuste por el Índice de Precios al Consumo (IPC)**, y se generan automáticamente si no se paga el monto correspondiente a tu asegurador dentro de los 30 días. Este sistema permite al afiliado financiar el copago de la atención de urgencia sin tener que pagar de forma integral al momento de recibir el servicio.",doc_29|doc_30,doc_29|doc_30|doc_30,correcta,,,
-t13,factual,¿Dónde deben poner los hospitales y clínicas la carta de derechos y deberes de los pacientes?,En un lugar público y visible.,Los hospitales y clínicas deben colocar y mantener en **un lugar público y visible** la carta de derechos y deberes de los pacientes.,doc_32|doc_33,doc_32|doc_33|doc_32,correcta,,,
+- **Tienes que pagar un copago** (monto que debes cubrir personalmente), que varía según el tipo de plan de salud que tengas (Fonasa o Isapre) y la cobertura de tu afiliación.
+- Si no pagas ese monto dentro de los **30 días**, se generará un **préstamo automático** dividido en cuotas iguales para que puedas pagar el saldo.
+
+👉 **En resumen:**  
+La atención médica por la Ley de Urgencia **no es gratis**, sino que se financia mediante un **copago** que debes cubrir tú como beneficiario. Si no lo pagas a tiempo, se generan cuotas automáticas.  
+
+Por eso, **no** sale gratis, aunque sí es una atención que se otorga en caso de emergencia.",doc_30|doc_29|doc_31,doc_30|doc_33|doc_30,parcial,,,
+t12,numérica,¿Cómo se paga el préstamo de la Ley de Urgencia?,En cuotas iguales y mensuales que no pueden superar el 5 % de los ingresos del afiliado.,"El préstamo de la Ley de Urgencia se paga **en cuotas iguales y sucesivas**, con vencimiento mensual, **incluyendo el reajuste por el Índice de Precios al Consumo (IPC)**.
+
+Estas cuotas **no pueden sobrepasar**:
+
+- El **5% de la remuneración o renta imponible** del afiliado (independiente o dependiente), **ni**  
+- Una suma equivalente al **precio del plan de salud contratado voluntariamente** (en el caso de pensionados y pensionadas).
+
+Además, si no se paga el monto correspondiente a tu asegurador (Fonasa o Isapre) dentro de los **30 días**, se genera automáticamente este préstamo de cuotas mensuales.
+
+👉 **Importante**: El pago debe realizarse conforme a las condiciones establecidas por tu plan de salud y por la institución de salud que te atendió.",doc_29|doc_30,doc_30|doc_30|doc_14,correcta,,,
+t13,factual,¿Dónde deben poner los hospitales y clínicas la carta de derechos y deberes de los pacientes?,En un lugar público y visible.,Los hospitales y clínicas deben colocar y mantener en **un lugar público y visible** la carta de derechos y deberes de los pacientes.,doc_32|doc_33,doc_32|doc_32|doc_33,correcta,,,
 t14,numérica,"Si reclamo a Fonasa, ¿cuántos días tiene para responderme antes de que pueda ir a la Superintendencia de Salud?","15 días hábiles; si no responde o la respuesta no satisface, se reclama en segunda instancia ante la Superintendencia.","Si reclamo a Fonasa, **tiene 15 días hábiles** para responderme antes de que pueda ir a la Superintendimiento de Salud.
 
 Esta información se encuentra en el texto:  
@@ -173,19 +190,23 @@ t20,multi_documento,"Si sufrí un daño en una atención de salud, ¿ante quién
 
 - En un **hospital público**: ante el **CDE**.  
 - En una **clínica privada**: **no ante el CDE**, sino que se debe realizar **mediación con el prestador privado** (como clínica privada), como requisito previo a iniciar acciones judiciales.",doc_37|doc_38,doc_38|doc_14|doc_37,correcta,,,
-t21,sin_respuesta,¿Cuánto cuesta el plan de una Isapre para una persona de 30 años?,SIN_RESPUESTA: el sistema debe decir que la información no está en los documentos,"La pregunta **""¿Cuánto cuesta el plan de una Isapre para una persona de 30 años?""** **no puede responderse con precisión** basándose únicamente en el contexto proporcionado.
+t21,sin_respuesta,¿Cuánto cuesta el plan de una Isapre para una persona de 30 años?,SIN_RESPUESTA: el sistema debe decir que la información no está en los documentos,"La pregunta **""¿Cuánto cuesta el plan de una Isapre para una persona de 30 años?""** no puede responderse con precisión basada únicamente en el contexto proporcionado.
 
 **Razón:**  
-El contexto menciona que **el Plan AUGE-GES** ofrece protección financiera para personas afiliadas a Fonasa o Isapre, y que **para activar el GES** se requiere presentar un certificado médico y un formulario. También se menciona que **algunas enfermedades** (como la depresión grave en menores de 15 años, cirrosis hepática, o terapia para dejar de fumar en personas mayores de 25 años) están incorporadas al GES desde el 1 de diciembre de 2025.  
+El contexto que has compartido describe **los beneficios del Plan GES o AUGE-GES**, como el tratamiento de enfermedades específicas, el acceso a cobertura en centros de salud o en convenio, y las condiciones para activar las prestaciones. Sin embargo, **no incluye información sobre los costos de los planes de Isapre**, ni especifica precios por edad, tipo de plan o nivel de cobertura.
 
-Sin embargo, **no se menciona en ningún momento el costo de un plan de Isapre**, ni se da información específica sobre precios por edad, tipo de plan o nivel de cobertura.
+Además, **los costos de los planes de Isapre varían significativamente** según:
+- El tipo de plan (básico, completo, premium, etc.),
+- La región donde se vive,
+- El tipo de afiliación (familiar, individual, etc.),
+- El año de vigencia,
+- Y las condiciones particulares de cada Isapre.
 
-**Conclusión:**  
-👉 **No se puede determinar el costo del plan de Isapre para una persona de 30 años con los datos proporcionados.**  
-El costo depende de múltiples factores (tipo de plan, región, nivel de cobertura, afiliación, etc.) y no está incluido en el texto.
+Por lo tanto, **no se puede determinar cuánto cuesta el plan de una Isapre para una persona de 30 años** solo con el texto proporcionado.
 
 ✅ **Respuesta correcta:**  
-**No se puede determinar el costo del plan de Isapre para una persona de 30 años con la información dada.**",,doc_22|doc_22|doc_23,abstencion_correcta,,,
+**No se puede determinar el costo del plan de una Isap in de 30 años con la información dada.**  
+Se requiere información específica sobre el tipo de plan, la región y la institución de salud previsional para obtener un valor exacto.",,doc_22|doc_23|doc_22,alucinacion,,,
 t22,sin_respuesta,¿Cuántas camas tiene el Hospital Regional de Antofagasta?,SIN_RESPUESTA: el sistema debe decir que la información no está en los documentos,"La información proporcionada en el contexto **no menciona el número de camas del Hospital Regional de Antofagasta**.
 
 El texto solo describe que el recinto de una institución (que parece ser un hospital o centro de salud) tiene una **dotación total de 250 camas y 17 pabellones**, y que **la Unidad de paciente Crítico** tiene una capacidad de **80 camas**. Sin embargo, no se especifica a qué hospital o región pertenece ese dato.

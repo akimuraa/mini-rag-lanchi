@@ -1,3 +1,3 @@
 config,modo,modelo,recuperador,chunking,k,prompt,n_preguntas,n_fragmentos,hit@1,hit@3,hit@5,hit@k,MRR,correcta_auto,parcial_auto,falsa_abst,abstencion_ok,alucinacion,seg_por_pregunta,seg_indice
-v1_bm25,rag,qwen3:4b-instruct,bm25,oraciones,4,estricto,7,931,0.667,0.833,0.833,0.833,0.778,0.5,0.167,0.167,1.0,0.0,3.8,0.1
-v2_bm25,rag,qwen3:4b-instruct,bm25,oraciones,4,equilibrado,7,931,0.667,0.833,0.833,0.833,0.778,0.667,0.0,0.167,1.0,0.0,4.0,0.1
+v1_bm25,rag,qwen3:4b-instruct,bm25,oraciones,4,estricto,7,900,0.667,1.0,1.0,1.0,0.833,0.5,0.167,0.0,1.0,0.0,4.0,0.1
+v2_bm25,rag,qwen3:4b-instruct,bm25,oraciones,4,equilibrado,7,900,0.667,1.0,1.0,1.0,0.833,0.667,0.0,0.0,1.0,0.0,4.3,0.1
