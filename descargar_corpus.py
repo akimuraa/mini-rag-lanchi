@@ -15,6 +15,8 @@ y volver a correr este script.
 Uso:
     python descargar_corpus.py
 """
+from __future__ import annotations  # para que funcione también con Python 3.9 (Mac)
+
 import csv
 import io
 import re
