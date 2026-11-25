@@ -40,7 +40,7 @@ pregunta ──► recuperador (k fragmentos) ──► prompt + fragmentos nume
 
 ## 3. Recuperación (`src/retrievers.py`)
 
-Todos los recuperadores tienen `buscar(pregunta, k) → [(fragmento, score)]`.
+Todos los recuperadores tienen `buscar(pregunta, k) → [(índice del fragmento, score)]; RAG.recuperar lo convierte en (Fragmento, score)`.
 
 - **TF-IDF**: bolsa de palabras ponderada, con unigramas y bigramas, sin tildes ni stopwords.
 - **BM25**: como TF-IDF, pero satura la frecuencia y normaliza por largo del fragmento.

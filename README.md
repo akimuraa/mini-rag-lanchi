@@ -6,7 +6,7 @@ Proyecto NLP UAI 2026: Mini-RAG para Lang-Chi (Grupo 5)
 
 - Python 3.13 (probado con 3.13.17)
 - Dependencias: `pip install -r requirements.txt`
-- Ollama con los modelos locales: `ollama pull qwen3:4b` y `ollama pull gemma3:4b`
+- Ollama con los modelos locales: `ollama pull qwen3:4b-instruct`, `ollama pull qwen3:4b` y `ollama pull gemma3:4b`
 
 ## Datos
 
@@ -54,3 +54,46 @@ Resultados en test (20 preguntas con documento esperado):
 | oraciones_dense | oraciones + título | MiniLM multilingüe | 0,55 | 0,80 | 0,90 | 0,680 |
 | oraciones_hybrid | oraciones + título | BM25 + denso (RRF) | 0,80 | 0,85 | 0,85 | 0,833 |
 | **oraciones_bm25 / v2_bm25** | oraciones + título | **BM25** | **0,80** | **0,95** | **0,95** | **0,858** |
+
+Configuración elegida con dev: **BM25 + oraciones con título, k = 4** (`v2_bm25`); ver R5 en `docs/decisiones.md`.
+
+Generación (con Ollama abierto; en un computador local, unos 5 a 7 segundos por pregunta):
+
+```
+python evaluar.py --configs v1_bm25 v2_bm25 --split dev --modelo qwen3:4b-instruct --salida results/dev_prompts
+python evaluar.py --configs v2_bm25 --modos closed rag oraculo --modelo qwen3:4b-instruct --salida results/qwen3
+python evaluar.py --configs oraciones_bm25 --modelo qwen3:4b-instruct --salida results/prompt_basico
+python evaluar.py --configs v2_bm25 --modos closed rag oraculo --modelo gemma3:4b --salida results/gemma3
+python resumir_anotaciones.py      # tabla de respuestas y acuerdo entre anotadoras
+```
+
+## Probar el sistema
+
+```
+python chat.py --config v2_bm25 --modelo qwen3:4b-instruct
+```
+
+## Resultados de respuestas (test, anotación manual)
+
+[Pegar aquí la tabla de results/tabla_respuestas.csv.] Acuerdo entre anotadoras: __ % (kappa = __).
+
+Justificación de cada cambio: [docs/decisiones.md](docs/decisiones.md). Explicación de cada módulo: [docs/explicacion_codigo.md](docs/explicacion_codigo.md).
+
+## Configuración recomendada
+
+BM25 + fragmentos por oraciones con título + k = 4 + prompt equilibrado + `qwen3:4b-instruct`.
+
+## Limitaciones
+
+- Corpus de 40 de los 48 documentos previstos: 8 sitios bloquearon la descarga (D4 en `docs/decisiones.md`).
+- Dev tiene solo 6 preguntas con respuesta y ninguna numérica, así que las decisiones se tomaron con poca evidencia.
+- Las métricas automáticas de respuesta son aproximadas; la tabla oficial es la de anotación manual.
+- Las páginas web pueden cambiar: `descargar_corpus.py` podría no reproducir exactamente el mismo texto.
+
+## Equipo
+
+| Integrante | Rol |
+|---|---|
+| Catalina Gutierrez | Datos y evaluación |
+| Amara Kimura | Recuperación y repositorio |
+| Yulissa Espitia | Generación y prompts |
