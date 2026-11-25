@@ -1,0 +1,10 @@
+corrida,n,fuente,correcta,parcial,incorrecta,alucinacion,abstencion_correcta,abstencion_falsa,acuerdo_%,kappa
+dev_prompts/v1_bm25__rag__qwen3-4b-instruct,7,manual,5,1,0,0,1,0,100.0,1.0
+dev_prompts/v2_bm25__rag__qwen3-4b-instruct,7,manual,4,2,0,0,1,0,85.7,0.731
+gemma3/v2_bm25__closed__gemma3-4b,23,manual,0,2,11,1,2,7,95.7,0.935
+gemma3/v2_bm25__oraculo__gemma3-4b,23,manual,13,3,3,0,3,1,95.7,0.933
+gemma3/v2_bm25__rag__gemma3-4b,23,manual,11,4,3,0,3,2,95.7,0.939
+prompt_basico/oraciones_bm25__rag__qwen3-4b-instruct,23,manual,14,4,1,1,2,1,87.0,0.77
+qwen3/v2_bm25__closed__qwen3-4b-instruct,23,manual,0,2,10,1,2,8,100.0,1.0
+qwen3/v2_bm25__oraculo__qwen3-4b-instruct,23,manual,11,6,1,0,3,2,95.7,0.935
+qwen3/v2_bm25__rag__qwen3-4b-instruct,23,manual,13,3,2,0,3,2,95.7,0.929
