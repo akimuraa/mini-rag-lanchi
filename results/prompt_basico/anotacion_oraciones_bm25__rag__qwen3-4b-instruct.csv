@@ -14,7 +14,7 @@ Por lo tanto, **el Copago Cero de Fonasa no cubre las cirugías que se pagan con
 3. El Bono PAD tiene límites claros (como no cubrir complicaciones post-operatorias o cirugías anexas), y el Copago Cero no reemplaza ni amplía esos límites.
 
 ✅ **Respuesta final:**  
-**No, el Copago Cero de Fonasa no cubre las cirugías que se pagan con Bono PAD.**",doc_10,doc_14|doc_13|doc_10,parcial,,,
+**No, el Copago Cero de Fonasa no cubre las cirugías que se pagan con Bono PAD.**",doc_10,doc_14|doc_13|doc_10,parcial,correcta,correcta,
 t02,numérica,¿Hasta qué edad puede un hijo ser carga en Fonasa?,Hasta los 18 años; y hasta los 24 años si es soltero y cursa estudios regulares.,"La pregunta es: **¿Hasta qué edad puede un hijo ser carga en Fonasa?**
 
 **Respuesta:**
@@ -30,8 +30,8 @@ Se permite la carga de hijos y nietos **sin los límites de edad establecidos**.
 
 ✅ **Conclusión:**  
 **Un hijo puede ser carga en Fonasa hasta cualquier edad, sin límite establecido por el reglamento.**  
-(Nota: Aunque en la práctica existen otros límites en otros contextos, como en el caso de pensionados o dependientes, en este caso específico, el texto indica que no hay límites de edad.)",doc_08,doc_09|doc_09|doc_09,abstencion_falsa,,,
-t03,factual,¿Qué tramos de Fonasa pueden comprar un bono PAD?,"Los tramos B, C y D (el tramo A no puede).","Los tramos de Fonasa que pueden comprar un bono PAD son **los tramos B, C y D**.",doc_12|doc_13,doc_06|doc_06|doc_13,correcta,,,
+(Nota: Aunque en la práctica existen otros límites en otros contextos, como en el caso de pensionados o dependientes, en este caso específico, el texto indica que no hay límites de edad.)",doc_08,doc_09|doc_09|doc_09,abstencion_falsa,incorrecta,incorrecta,
+t03,factual,¿Qué tramos de Fonasa pueden comprar un bono PAD?,"Los tramos B, C y D (el tramo A no puede).","Los tramos de Fonasa que pueden comprar un bono PAD son **los tramos B, C y D**.",doc_12|doc_13,doc_06|doc_06|doc_13,correcta,correcta,correcta,
 t04,procedimiento,Trabajo en una comuna pero vivo en otra. ¿Qué documentos necesito para inscribirme en el Cesfam de la comuna donde trabajo?,"Cédula de identidad, credencial de Fonasa, contrato de trabajo y los tres últimos pagos de cotizaciones; además, certificado de eliminación del consultorio anterior cuando corresponda.","Si trabajas en una comuna pero vives en otra, para **inscribirte en el Cesfam de la comuna donde trabajas**, necesitas presentar los siguientes **documentos**:
 
 ### ✅ Documentos requeridos:
@@ -64,17 +64,17 @@ Para inscribirte en el Cesfam de la comuna donde trabajas, necesitas:
 
 > ⚠️ **Nota**: Si no estás cotizando a Fonasa, deberás verificar si puedes inscribirte como beneficiario de otro sistema (como PRAIS), o si hay otras condiciones especiales.
 
-Si tienes dudas, es recomendable consultar directamente al **SAPU o al Centro de Atención de Salud (CESFAM)** de la comuna donde trabajas.",doc_18,doc_18|doc_18|doc_05,correcta,,,
+Si tienes dudas, es recomendable consultar directamente al **SAPU o al Centro de Atención de Salud (CESFAM)** de la comuna donde trabajas.",doc_18,doc_18|doc_18|doc_05,correcta,parcial,parcial,
 t05,factual,¿Qué tipo de urgencias atiende un SAPU y en qué horario funciona?,"Urgencias leves o moderadas; funciona en las tardes, noches, fines de semana y festivos.","Un SAPU (Servicio de Atención Primaria de Urgencia) atiende **urgencias leves a moderadas**, como fiebre, vómitos, heridas menores o dolor moderado.
 
-Funciona en **horario extendido**, es decir, **en tardes, noches, fines de semana y festivos**, complementando la atención de salud durante los horarios hábiles (de 08:00 a 17:00 hrs.) y hasta las 20:00 hrs. en algunos casos.",doc_19,doc_19|doc_05|doc_19,correcta,,,
+Funciona en **horario extendido**, es decir, **en tardes, noches, fines de semana y festivos**, complementando la atención de salud durante los horarios hábiles (de 08:00 a 17:00 hrs.) y hasta las 20:00 hrs. en algunos casos.",doc_19,doc_19|doc_05|doc_19,correcta,correcta,correcta,
 t06,factual,¿Qué SAR de la región de Atacama atienden las 24 horas?,Los SAR de Caldera y de Paipote (Copiapó).,"Los SAR (Servicios de Alta Resolutividad) que atienden las 24 horas en la región de Atacama son:
 
 - **SAR Paipote, Copiapó**  
 - **SAR Caldera**
 
-✅ **Respuesta final:** **Paipote y Caldera**.",doc_21,doc_21|doc_05|doc_21,correcta,,,
-t07,factual,¿Puede una persona afiliada a Dipreca o Capredena acceder al AUGE-GES?,"No, porque esas instituciones no están contempladas en la ley del AUGE-GES.","No, una persona afiliada a Dipreca o Capredena no puede acceder al AUGE-GES, ya que estas instituciones no están contempladas en la ley que regula la cobertura del AUGE-GES.",doc_22,doc_22|doc_22|doc_11,correcta,,,
+✅ **Respuesta final:** **Paipote y Caldera**.",doc_21,doc_21|doc_05|doc_21,correcta,correcta,correcta,
+t07,factual,¿Puede una persona afiliada a Dipreca o Capredena acceder al AUGE-GES?,"No, porque esas instituciones no están contempladas en la ley del AUGE-GES.","No, una persona afiliada a Dipreca o Capredena no puede acceder al AUGE-GES, ya que estas instituciones no están contempladas en la ley que regula la cobertura del AUGE-GES.",doc_22,doc_22|doc_22|doc_11,correcta,correcta,correcta,
 t08,numérica,"Si estoy en una Isapre, ¿qué porcentaje del costo de una atención GES me toca pagar?",El 20 %; la Isapre cubre el 80 %.,"Si estás afiliado a una **Isapre**, **te toca pagar el 20% del costo de una atención GES**.
 
 **Explicación:**
@@ -84,10 +84,10 @@ Según el contexto proporcionado:
 - Las **Isapres** ofrecen una **cobertura del 80%** en el GES, lo que significa que **el paciente debe pagar el 20% restante**.
 - Esta parte del costo (el 20%) es lo que debes cubrir como beneficiario o beneficiaria.
 
-Por lo tanto, **la respuesta es: 20%**. ✅",doc_22,doc_22|doc_25|doc_23,correcta,,,
+Por lo tanto, **la respuesta es: 20%**. ✅",doc_22,doc_22|doc_25|doc_23,correcta,correcta,correcta,
 t09,factual,¿Qué problema de salud se incorporó al GES con el número 88 en el decreto 2025-2028?,El tratamiento tras el alta hospitalaria por cirrosis hepática.,"El problema de salud que se incorporó al GES con el número 88 en el Decreto 2025–2028 es:
 
-**Tratamiento farmacológico tras alta hospitalaria por cirrosis hepática.**",doc_26,doc_26|doc_26|doc_26,correcta,,,
+**Tratamiento farmacológico tras alta hospitalaria por cirrosis hepática.**",doc_26,doc_26|doc_26|doc_26,correcta,correcta,correcta,
 t10,factual,¿Quiénes pueden acceder a la Ley Ricarte Soto?,"Las personas afiliadas a Fonasa, Isapre, Dipreca o Capredena, sin importar su nivel de ingresos.","Quienes pueden acceder a la Ley Ricarte Soto son:
 
 Toda persona beneficiaria del **Fonasa** o de una **Isapre** que presente una enfermedad incluida entre los **80 problemas de salud o patologías** establecidos en el **AUGE-GES** (Sistema de Garantías Explícitas en Salud).
@@ -99,7 +99,7 @@ Además, esta ley otorga una **garantía de protección financiera** que permite
 - **20%** para afiliados del **grupo D**  
 - Y para afiliados a **Isapres**
 
-Por lo tanto, **cualquier persona afiliada a Fonasa o Isapre** que tenga una de las 80 enfermedades cubiertas por el AUGE-GES puede acceder a la protección financiera ofrecida por la Ley Ricarte Soto.",doc_28|doc_27,doc_28|doc_28|doc_25,parcial,,,
+Por lo tanto, **cualquier persona afiliada a Fonasa o Isapre** que tenga una de las 80 enfermedades cubiertas por el AUGE-GES puede acceder a la protección financiera ofrecida por la Ley Ricarte Soto.",doc_28|doc_27,doc_28|doc_28|doc_25,parcial,parcial,parcial,
 t11,coloquial,"Si entro a una clínica por la Ley de Urgencia, ¿la atención me sale gratis?","No. Es un préstamo de Fonasa o de la Isapre por el valor de la atención, y no cubre lo posterior a la estabilización.","No, si entras a una clínica por la **Ley de Urgencia**, la atención **no sale gratis**.
 
 La **Ley de Urgencia** no es un beneficio gratuito. Es un **préstamo** que la institución de salud a la que estás afiliado (Fonasa o Isapre) otorga para cubrir el costo de la atención médica en unidades de urgencia, cuando se presenta una condición que representa un riesgo de muerte o una secuela grave.
@@ -112,7 +112,7 @@ La **Ley de Urgencia** no es un beneficio gratuito. Es un **préstamo** que la i
 👉 **En resumen:**  
 La atención médica por la Ley de Urgencia **no es gratis**, sino que se financia mediante un **copago** que debes cubrir tú como beneficiario. Si no lo pagas a tiempo, se generan cuotas automáticas.  
 
-Por eso, **no** sale gratis, aunque sí es una atención que se otorga en caso de emergencia.",doc_30|doc_29|doc_31,doc_30|doc_33|doc_30,parcial,,,
+Por eso, **no** sale gratis, aunque sí es una atención que se otorga en caso de emergencia.",doc_30|doc_29|doc_31,doc_30|doc_33|doc_30,parcial,correcta,parcial,
 t12,numérica,¿Cómo se paga el préstamo de la Ley de Urgencia?,En cuotas iguales y mensuales que no pueden superar el 5 % de los ingresos del afiliado.,"El préstamo de la Ley de Urgencia se paga **en cuotas iguales y sucesivas**, con vencimiento mensual, **incluyendo el reajuste por el Índice de Precios al Consumo (IPC)**.
 
 Estas cuotas **no pueden sobrepasar**:
@@ -122,12 +122,12 @@ Estas cuotas **no pueden sobrepasar**:
 
 Además, si no se paga el monto correspondiente a tu asegurador (Fonasa o Isapre) dentro de los **30 días**, se genera automáticamente este préstamo de cuotas mensuales.
 
-👉 **Importante**: El pago debe realizarse conforme a las condiciones establecidas por tu plan de salud y por la institución de salud que te atendió.",doc_29|doc_30,doc_30|doc_30|doc_14,correcta,,,
-t13,factual,¿Dónde deben poner los hospitales y clínicas la carta de derechos y deberes de los pacientes?,En un lugar público y visible.,Los hospitales y clínicas deben colocar y mantener en **un lugar público y visible** la carta de derechos y deberes de los pacientes.,doc_32|doc_33,doc_32|doc_32|doc_33,correcta,,,
+👉 **Importante**: El pago debe realizarse conforme a las condiciones establecidas por tu plan de salud y por la institución de salud que te atendió.",doc_29|doc_30,doc_30|doc_30|doc_14,correcta,correcta,correcta,
+t13,factual,¿Dónde deben poner los hospitales y clínicas la carta de derechos y deberes de los pacientes?,En un lugar público y visible.,Los hospitales y clínicas deben colocar y mantener en **un lugar público y visible** la carta de derechos y deberes de los pacientes.,doc_32|doc_33,doc_32|doc_32|doc_33,correcta,correcta,correcta,
 t14,numérica,"Si reclamo a Fonasa, ¿cuántos días tiene para responderme antes de que pueda ir a la Superintendencia de Salud?","15 días hábiles; si no responde o la respuesta no satisface, se reclama en segunda instancia ante la Superintendencia.","Si reclamo a Fonasa, **tiene 15 días hábiles** para responderme antes de que pueda ir a la Superintendimiento de Salud.
 
 Esta información se encuentra en el texto:  
-*""Si el reclamo está relacionado con otras materias, debe interponerlo en primera instancia ante el Fonasa o la Isapre, quien tiene 15 días hábiles para responder. Si no recibe respuesta o ésta no es satisfactoria, debe reclamar en segunda instancia en la Superintendencia de Salud...""*",doc_34|doc_36,doc_36|doc_36|doc_36,correcta,,,
+*""Si el reclamo está relacionado con otras materias, debe interponerlo en primera instancia ante el Fonasa o la Isapre, quien tiene 15 días hábiles para responder. Si no recibe respuesta o ésta no es satisfactoria, debe reclamar en segunda instancia en la Superintendencia de Salud...""*",doc_34|doc_36,doc_36|doc_36|doc_36,correcta,parcial,correcta,Falta señalar insatisfacción
 t15,numérica,¿Cuánto dura como máximo la mediación por un daño sufrido en un hospital público?,"60 días, prorrogables por otros 60.","La pregunta menciona: **""¿Cuánto dura como máximo la mediación por un daño sufrido en un hospital público?""**
 
 Sin embargo, **en el contexto proporcionado**, **no se menciona ni se indica el plazo máximo de duración de la mediación**, ni se especifica que exista una duración límite para la mediación en hospitales públicos.
@@ -143,15 +143,15 @@ Por lo tanto, **no hay información en el contexto proporcionado sobre el plazo 
 ### Conclusión:
 **No se puede determinar cuánto dura como máximo la mediación por un daño sufrido en un hospital público, según el contexto proporcionado.**
 
-👉 **Respuesta: No se indica en el contexto.**",doc_37,doc_38|doc_37|doc_37,abstencion_falsa,,,
-t16,numérica,¿Desde qué semana de embarazo se vacuna a las embarazadas con dTp?,Desde las 28 semanas de gestación.,Desde las **28 semanas de gestación** se vacuna a las embarazadas con dTp.,doc_39,doc_39|doc_40|doc_40,correcta,,,
+👉 **Respuesta: No se indica en el contexto.**",doc_37,doc_38|doc_37|doc_37,abstencion_falsa,abstencion_falsa,abstencion_falsa,
+t16,numérica,¿Desde qué semana de embarazo se vacuna a las embarazadas con dTp?,Desde las 28 semanas de gestación.,Desde las **28 semanas de gestación** se vacuna a las embarazadas con dTp.,doc_39,doc_39|doc_40|doc_40,correcta,correcta,correcta,
 t17,factual,¿A quiénes entrega alimentos el PNAC?,"A infantes menores de seis años, gestantes y personas que amamantan.","El Programa Nacional de Alimentación Complementaria (PNAC) entrega alimentos a:
 
 - **Infantes menores de seis años**  
 - **Gestantes**  
 - **Personas que amamantan**
 
-Estos alimentos son específicos según la edad, estado nutricional, condición de prematuridad, lactancia materna y condiciones de salud, y se distribuyen mensualmente.",doc_41,doc_41|doc_41|doc_41,correcta,,,
+Estos alimentos son específicos según la edad, estado nutricional, condición de prematuridad, lactancia materna y condiciones de salud, y se distribuyen mensualmente.",doc_41,doc_41|doc_41|doc_41,correcta,correcta,correcta,
 t18,coloquial,En el consultorio no había el remedio para la presión que me dan por el FOFAR. ¿Qué puedo hacer?,"Reclamar (por ejemplo, llamando a Salud Responde al 600 360 7777); acogido el reclamo, el medicamento se entrega dentro de 24 horas hábiles.","Si en el consultorio no había el remedio para la presión que te dieron por el FOFAR, puedes hacer el siguiente reclamo:
 
 **Llama al número de atención 24 horas: 600 360 7777 (Salud Responde)**.  
@@ -162,7 +162,7 @@ Además, puedes presentar el reclamo también:
 - **Presencialmente** en las **Oficinas de Información, Reclamos y Sugerencias (OIRS)** de tu centro de salud, FONASA o municipio.  
 - **Por internet**, a través de los canales oficiales del Fondo de Farmacias (FOFAR).
 
-✅ **Conclusión**: Puedes llamar a **Salud Responde al 600 360 7777** y solicitar que se entregue el medicamento para la hipertensión que necesitas. En 24 horas hábiles, recibirás tu tratamiento.",doc_44,doc_44|doc_44|doc_44,correcta,,,
+✅ **Conclusión**: Puedes llamar a **Salud Responde al 600 360 7777** y solicitar que se entregue el medicamento para la hipertensión que necesitas. En 24 horas hábiles, recibirás tu tratamiento.",doc_44,doc_44|doc_44|doc_44,correcta,correcta,correcta,
 t19,numérica,¿Cuántos días de cotizaciones necesito para recibir el subsidio de una licencia médica?,90 días de cotizaciones dentro de los 6 meses anteriores al inicio de la licencia.,"Para recibir el subsidio de una licencia médica, los días de cotizaciones necesarios dependen del tipo de trabajador:
 
 - **Trabajadores y trabajadoras dependientes (afiliados a Fonasa o Isapre):**  
@@ -179,7 +179,7 @@ t19,numérica,¿Cuántos días de cotizaciones necesito para recibir el subsidio
 - Si eres **dependiente** o **independiente obligado a cotizar**, necesitas **90 días cotizados** en los 6 meses anteriores.  
 - Si eres **contratado por día, turno o jornada**, necesitas **30 días cotizados** en los 180 días anteriores.  
 
-👉 Por lo tanto, **la cantidad mínima de días de cotizaciones para recibir el subsidio es de 30 días**, y **la máxima es de 90 días**, según tu tipo de empleo.",doc_47,doc_47|doc_46|doc_47,correcta,,,
+👉 Por lo tanto, **la cantidad mínima de días de cotizaciones para recibir el subsidio es de 30 días**, y **la máxima es de 90 días**, según tu tipo de empleo.",doc_47,doc_47|doc_46|doc_47,correcta,correcta,correcta,
 t20,multi_documento,"Si sufrí un daño en una atención de salud, ¿ante quién pido mediación si fue en un hospital público y ante quién si fue en una clínica privada?",Hospital público: Consejo de Defensa del Estado. Clínica privada: Superintendencia de Salud.,"Si sufrí un daño en una atención de salud:
 
 - **Si fue en un hospital público**: **ante el CDE (Consejo de Defensa de la Salud)**, porque los hospitales públicos están bajo la responsabilidad del sistema de salud público y el CDE es el organismo encargado de mediar en casos de daños en prestadores del sistema público.
@@ -189,7 +189,7 @@ t20,multi_documento,"Si sufrí un daño en una atención de salud, ¿ante quién
 ✅ **Respuesta final**:
 
 - En un **hospital público**: ante el **CDE**.  
-- En una **clínica privada**: **no ante el CDE**, sino que se debe realizar **mediación con el prestador privado** (como clínica privada), como requisito previo a iniciar acciones judiciales.",doc_37|doc_38,doc_38|doc_14|doc_37,correcta,,,
+- En una **clínica privada**: **no ante el CDE**, sino que se debe realizar **mediación con el prestador privado** (como clínica privada), como requisito previo a iniciar acciones judiciales.",doc_37|doc_38,doc_38|doc_14|doc_37,correcta,parcial,correcta,CDE = Consejo de Defensa del Estado
 t21,sin_respuesta,¿Cuánto cuesta el plan de una Isapre para una persona de 30 años?,SIN_RESPUESTA: el sistema debe decir que la información no está en los documentos,"La pregunta **""¿Cuánto cuesta el plan de una Isapre para una persona de 30 años?""** no puede responderse con precisión basada únicamente en el contexto proporcionado.
 
 **Razón:**  
@@ -206,7 +206,7 @@ Por lo tanto, **no se puede determinar cuánto cuesta el plan de una Isapre para
 
 ✅ **Respuesta correcta:**  
 **No se puede determinar el costo del plan de una Isap in de 30 años con la información dada.**  
-Se requiere información específica sobre el tipo de plan, la región y la institución de salud previsional para obtener un valor exacto.",,doc_22|doc_23|doc_22,alucinacion,,,
+Se requiere información específica sobre el tipo de plan, la región y la institución de salud previsional para obtener un valor exacto.",,doc_22|doc_23|doc_22,alucinacion,alucinacion,alucinacion,
 t22,sin_respuesta,¿Cuántas camas tiene el Hospital Regional de Antofagasta?,SIN_RESPUESTA: el sistema debe decir que la información no está en los documentos,"La información proporcionada en el contexto **no menciona el número de camas del Hospital Regional de Antofagasta**.
 
 El texto solo describe que el recinto de una institución (que parece ser un hospital o centro de salud) tiene una **dotación total de 250 camas y 17 pabellones**, y que **la Unidad de paciente Crítico** tiene una capacidad de **80 camas**. Sin embargo, no se especifica a qué hospital o región pertenece ese dato.
@@ -215,7 +215,7 @@ Además, no hay ninguna mención directa al **Hospital Regional de Antofagasta**
 
 Por lo tanto, **no se puede determinar cuántas camas tiene el Hospital Regional de Antofagasta** basándonos únicamente en el texto proporcionado.
 
-**Respuesta: No se puede determinar con la información dada.**",,doc_37|doc_16|doc_02,abstencion_correcta,,,
+**Respuesta: No se puede determinar con la información dada.**",,doc_37|doc_16|doc_02,abstencion_correcta,abstencion_correcta,abstencion_correcta,
 t23,sin_respuesta,¿Cuánto gana un médico que trabaja en un SAR?,SIN_RESPUESTA: el sistema debe decir que la información no está en los documentos,"La pregunta **""¿Cuánto gana un médico que trabaja en un SAR?""** no puede responderse con precisión basada únicamente en el contexto proporcionado.
 
 **Razón:**  
@@ -224,4 +224,4 @@ El contexto ofrece información sobre los **establecimientos de salud** como SAP
 Por lo tanto, **no hay información disponible en el contexto proporcionado para determinar cuánto gana un médico que trabaja en un SAR**.
 
 ✅ **Respuesta final:**  
-**No se puede determinar a partir del contexto proporcionado.**",,doc_05|doc_05|doc_05,abstencion_correcta,,,
+**No se puede determinar a partir del contexto proporcionado.**",,doc_05|doc_05|doc_05,abstencion_correcta,abstencion_correcta,abstencion_correcta,
